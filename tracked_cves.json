@@ -1,0 +1,3299 @@
+{
+  "CVE-2026-102268": {
+    "cve_id": "CVE-2026-102268",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-102268",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:99025",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99025",
+        "component": "quay/quay-rhel8:1793993674",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99027",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99027",
+        "component": "quay/quay-rhel8:1793993854",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99024",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99024",
+        "component": "quay/quay-rhel8:1793993848",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99023",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99023",
+        "component": "quay/quay-rhel8:1793993771",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99022",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99022",
+        "component": "quay/quay-rhel9:1793993799",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99026",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99026",
+        "component": "quay/quay-rhel9:1793993778",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99019",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99019",
+        "component": "quay/quay-rhel9:1793993890",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99021",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99021",
+        "component": "quay/quay-rhel8:1793993730",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-11-11"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:30.257418+00:00",
+    "matched_target": true,
+    "public_date": "2026-09-28T20:26:13Z",
+    "score": 9.1,
+    "severity": "critical",
+    "summary": "pyjwt: PyJWT: Authentication bypass via improper public key validation",
+    "unfixed": [
+      {
+        "component": "openshift-sandboxed-containers/osc-podvm-builder-rhel9",
+        "fix_state": "Not affected",
+        "product": "Confidential Compute Attestation"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-agentic-sandbox-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-service-api-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-to-dataverse-exporter-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift4/ose-ansible-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-ironic-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift5/ose-ironic-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      },
+      {
+        "component": "quay/quay-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Quay 5"
+      }
+    ]
+  },
+  "CVE-2026-110264": {
+    "cve_id": "CVE-2026-110264",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-110264",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:21.603193+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-22T00:33:48Z",
+    "score": null,
+    "severity": "critical",
+    "summary": "ruby: integer overflow issue in regular expression compiler",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-110697": {
+    "cve_id": "CVE-2026-110697",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-110697",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:99025",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99025",
+        "component": "quay/quay-rhel8:1793993674",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99027",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99027",
+        "component": "quay/quay-rhel8:1793993854",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99024",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99024",
+        "component": "quay/quay-rhel8:1793993848",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99023",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99023",
+        "component": "quay/quay-rhel8:1793993771",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99022",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99022",
+        "component": "quay/quay-rhel9:1793993799",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99026",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99026",
+        "component": "quay/quay-rhel9:1793993778",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99019",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99019",
+        "component": "quay/quay-rhel9:1793993890",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99021",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99021",
+        "component": "quay/quay-rhel8:1793993730",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHEA-2026:102634",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:102634",
+        "component": "quay/quay-rhel9:1795414099",
+        "product": "Red Hat Quay 5.0",
+        "release_date": "2026-11-23"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:15.849435+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-11T14:00:00Z",
+    "score": 9.9,
+    "severity": "critical",
+    "summary": "quay: quay: SQL LIKE wildcard injection in robot listing leaks cross-tenant robot tokens",
+    "unfixed": []
+  },
+  "CVE-2026-113425": {
+    "cve_id": "CVE-2026-113425",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-113425",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-console-plugin-pf5-rhel9:1795608738",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-console-plugin-rhel9:1795607970",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105922",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105922",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796121759",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHEA-2026:104653",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:104653",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796020781",
+        "product": "Red Hat OpenShift Pipelines 1.24",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:110679",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110679",
+        "component": "quay/quay-rhel8:1796290745",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110678",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110678",
+        "component": "quay/quay-rhel8:1796327516",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:106144",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106144",
+        "component": "quay/quay-rhel8:1796047931",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:106676",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106676",
+        "component": "quay/quay-rhel8:1796150070",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-12-02"
+      },
+      {
+        "advisory": "RHSA-2026:108012",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108012",
+        "component": "quay/quay-rhel9:1796227264",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-12-03"
+      },
+      {
+        "advisory": "RHSA-2026:105277",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105277",
+        "component": "quay/quay-rhel9:1795459906",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:103487",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:103487",
+        "component": "quay/quay-rhel9:1795461654",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-25"
+      },
+      {
+        "advisory": "RHSA-2026:110675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110675",
+        "component": "quay/quay-rhel8:1796327080",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHEA-2026:102634",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:102634",
+        "component": "quay/quay-rhel9:1795414099",
+        "product": "Red Hat Quay 5.0",
+        "release_date": "2026-11-23"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:13.207181+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-18T15:23:28Z",
+    "score": 8.1,
+    "severity": "critical",
+    "summary": "nginx: NGINX use-after-free in worker process in the mail proxy server",
+    "unfixed": [
+      {
+        "component": "openshift-pipelines/pipelines-hub-ui-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Pipelines"
+      }
+    ]
+  },
+  "CVE-2026-113708": {
+    "cve_id": "CVE-2026-113708",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-113708",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:25.664917+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-07T16:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "github.com/argoproj/argo-cd/v3: github.com/argoproj/argo-cd/v2: argo-cd: A Kustomize remote ref can run commands in the repo-server",
+    "unfixed": [
+      {
+        "component": "odf4/odf-multicluster-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "openshift-gitops-1/argocd-agent-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/argocd-image-updater-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/argocd-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/gitops-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/gitops-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      }
+    ]
+  },
+  "CVE-2026-113709": {
+    "cve_id": "CVE-2026-113709",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-113709",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:25.821821+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-07T16:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "github.com/argoproj/argo-cd/v3: github.com/argoproj/argo-cd/v2: argo-cd: argocd: A Kustomize Helm config home can run commands in the repo-server",
+    "unfixed": [
+      {
+        "component": "odf4/odf-multicluster-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "openshift-gitops-1/argocd-agent-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/argocd-image-updater-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/argocd-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/gitops-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      },
+      {
+        "component": "openshift-gitops-1/gitops-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift GitOps"
+      }
+    ]
+  },
+  "CVE-2026-114406": {
+    "cve_id": "CVE-2026-114406",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-114406",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:90272",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:90272",
+        "component": "openshift/ose-rhel-coreos-8:412.86.202610250235-0",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:95745",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95745",
+        "component": "openshift/ose-rhel-coreos-9:413.92.202611041925-0",
+        "product": "Red Hat OpenShift Container Platform 4.13",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:89838",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89838",
+        "component": "openshift/ose-rhel-coreos-9:414.92.202610242240-0",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:106666",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106666",
+        "component": "openshift/ose-rhel-coreos-9:415.92.202612010950-0",
+        "product": "Red Hat OpenShift Container Platform 4.15",
+        "release_date": "2026-12-10"
+      },
+      {
+        "advisory": "RHSA-2026:89714",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89714",
+        "component": "openshift/ose-rhel-coreos-9:416.94.202610242150-0",
+        "product": "Red Hat OpenShift Container Platform 4.16",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:96282",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96282",
+        "component": "openshift/ose-rhel-coreos-9:417.94.202611061051-0",
+        "product": "Red Hat OpenShift Container Platform 4.17",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:89725",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89725",
+        "component": "openshift/ose-rhel-coreos-9:418.94.202610242013-0",
+        "product": "Red Hat OpenShift Container Platform 4.18",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:89651",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89651",
+        "component": "openshift/ose-rhel-coreos-9:4.19.9.6.202610241701-0",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:89333",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89333",
+        "component": "openshift/ose-rhel-coreos-9:4.20.9.6.202610242033-0",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:89232",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89232",
+        "component": "openshift/ose-rhel-coreos-9:4.21.9.6.202610241345-0",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:89197",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89197",
+        "component": "openshift/ose-rhel-coreos-9:4.22.9.8.202610241758-0",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-10-27"
+      },
+      {
+        "advisory": "RHSA-2026:107045",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:107045",
+        "component": "openshift-logging/cluster-logging-rhel9-operator:1795547677",
+        "product": "Logging Subsystem for Red Hat OpenShift 6.0",
+        "release_date": "2026-12-02"
+      },
+      {
+        "advisory": "RHSA-2026:92342",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:92342",
+        "component": "advanced-cluster-security/rhacs-central-db-rhel8:1793184257",
+        "product": "Red Hat Advanced Cluster Security for Kubernetes for IBM Z and LinuxONE 4.10",
+        "release_date": "2026-10-29"
+      },
+      {
+        "advisory": "RHSA-2026:95090",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95090",
+        "component": "advanced-cluster-security/rhacs-central-db-rhel9:1793745312",
+        "product": "Red Hat Advanced Cluster Security for Kubernetes for IBM Z and LinuxONE 4.11",
+        "release_date": "2026-11-04"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-controller-rhel9:1792840135",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-git-cloner-rhel9:1792835365",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-image-bundler-rhel9:1792835298",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-image-processing-rhel9:1792836805",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-rhel9-operator:1792844269",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-shared-resource-rhel9:1792837466",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-shared-resource-webhook-rhel9:1792838794",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-waiters-rhel9:1792837567",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89081",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89081",
+        "component": "openshift-builds/openshift-builds-webhook-rhel9:1792851895",
+        "product": "Red Hat OpenShift Builds 1.8.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-controller-rhel10:1792837598",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-git-cloner-rhel10:1792837398",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-image-bundler-rhel10:1792838765",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-image-processing-rhel10:1792835879",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-rhel10-operator:1792859629",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-shared-resource-rhel10:1792857112",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-shared-resource-webhook-rhel10:1792840655",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-waiters-rhel10:1792839475",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:89131",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:89131",
+        "component": "openshift-builds/openshift-builds-webhook-rhel10:1792835571",
+        "product": "Red Hat OpenShift Builds 1.9.4",
+        "release_date": "2026-10-24"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/argocd-agent-rhel9:1793686180",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/argocd-extensions-rhel9:1793682120",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/argocd-image-updater-rhel9:1793685934",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/argocd-rhel9:1793685630",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/argo-rollouts-rhel9:1793685815",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1793682423",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/dex-rhel9:1793682753",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/gitops-rhel9:1793682099",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/gitops-rhel9-operator:1793685996",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94581",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94581",
+        "component": "openshift-gitops-1/must-gather-rhel9:1793682096",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/argocd-agent-rhel9:1793691592",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/argocd-extensions-rhel9:1793692526",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/argocd-image-updater-rhel9:1793691769",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/argocd-rhel9:1793692411",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/argo-rollouts-rhel9:1793691749",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1793691990",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/dex-rhel9:1793691538",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/gitops-rhel9:1793692079",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/gitops-rhel9-operator:1793691784",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94583",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94583",
+        "component": "openshift-gitops-1/must-gather-rhel9:1793691455",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/argocd-agent-rhel9:1793684635",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/argocd-extensions-rhel9:1793684783",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/argocd-image-updater-rhel9:1793686869",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/argocd-promoter-extension-rhel9:1793685916",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/argocd-rhel9:1793685284",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/argo-rollouts-rhel9:1793684716",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/console-plugin-4-18-rhel9:1793686175",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1793685138",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/dex-rhel9:1793685777",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/gitops-promoter-rhel9:1793684735",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/gitops-rhel9:1793685586",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/gitops-rhel9-operator:1793685190",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      },
+      {
+        "advisory": "RHSA-2026:94584",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94584",
+        "component": "openshift-gitops-1/must-gather-rhel9:1793684655",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-03"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:23.115272+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-20T13:00:00Z",
+    "score": 6.8,
+    "severity": "critical",
+    "summary": "ca-certificates: Distrust eMudhra intermediate CA certificates due to security concerns",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-114938": {
+    "cve_id": "CVE-2026-114938",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-114938",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-rhel9-operator:1795676224",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105922",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105922",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796121759",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHEA-2026:104653",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:104653",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796020781",
+        "product": "Red Hat OpenShift Pipelines 1.24",
+        "release_date": "2026-11-30"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:13.559524+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-17T21:00:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "OpenJDK: OpenJDK: remote code execution via memory corruption on x86-64 systems with AVX-512 VBMI",
+    "unfixed": []
+  },
+  "CVE-2026-117691": {
+    "cve_id": "CVE-2026-117691",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-117691",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:96038",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96038",
+        "component": "rhbk/keycloak-operator-bundle:26.4.18-1",
+        "product": "Red Hat build of Keycloak 26.4",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96038",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96038",
+        "component": "rhbk/keycloak-rhel9:26.4-30",
+        "product": "Red Hat build of Keycloak 26.4",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96038",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96038",
+        "component": "rhbk/keycloak-rhel9-operator:26.4-31",
+        "product": "Red Hat build of Keycloak 26.4",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96037",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96037",
+        "component": "keycloak-services",
+        "product": "Red Hat build of Keycloak 26.4.18",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96037",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96037",
+        "component": "rhbk/keycloak-rhel9",
+        "product": "Red Hat build of Keycloak 26.4.18",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96039",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96039",
+        "component": "rhbk/keycloak-operator-bundle:26.6.9-1",
+        "product": "Red Hat build of Keycloak 26.6",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96039",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96039",
+        "component": "rhbk/keycloak-rhel9:26.6-25",
+        "product": "Red Hat build of Keycloak 26.6",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96039",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96039",
+        "component": "rhbk/keycloak-rhel9-operator:26.6-26",
+        "product": "Red Hat build of Keycloak 26.6",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96040",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96040",
+        "component": "keycloak-services",
+        "product": "Red Hat build of Keycloak 26.6.9",
+        "release_date": "2026-11-07"
+      },
+      {
+        "advisory": "RHSA-2026:96040",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96040",
+        "component": "rhbk/keycloak-rhel9",
+        "product": "Red Hat build of Keycloak 26.6.9",
+        "release_date": "2026-11-07"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:17.321718+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-05T00:00:00Z",
+    "score": 9.1,
+    "severity": "important",
+    "summary": "keycloak-services: keycloak-services: SAML redirect binding signature bypass via percent-encoded parameter names",
+    "unfixed": [
+      {
+        "component": "keycloak-services",
+        "fix_state": "Not affected",
+        "product": "Red Hat Single Sign-On 7"
+      }
+    ]
+  },
+  "CVE-2026-119618": {
+    "cve_id": "CVE-2026-119618",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-119618",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:102596",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:102596",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1795404954",
+        "product": "Red Hat OpenShift GitOps 1.20",
+        "release_date": "2026-11-23"
+      },
+      {
+        "advisory": "RHSA-2026:102593",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:102593",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1795400140",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-11-23"
+      },
+      {
+        "advisory": "RHSA-2026:102591",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:102591",
+        "component": "openshift-gitops-1/console-plugin-4-18-rhel9:1795404422",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-23"
+      },
+      {
+        "advisory": "RHSA-2026:102591",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:102591",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1795367900",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-11-23"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:16.044712+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-11T12:52:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "httpd:2.4/mod_http2: mod_http2: httpd: Remote code execution in mod_http2",
+    "unfixed": []
+  },
+  "CVE-2026-119990": {
+    "cve_id": "CVE-2026-119990",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-119990",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:16.121814+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-10T18:21:39Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "github.com/openai/openai-go/v3/azure: Azure OpenAI Elevation of Privilege Vulnerability",
+    "unfixed": [
+      {
+        "component": "openshift-service-mesh/kiali-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Service Mesh 3"
+      },
+      {
+        "component": "rhacm2/acm-grafana-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Advanced Cluster Management for Kubernetes 5"
+      }
+    ]
+  },
+  "CVE-2026-121810": {
+    "cve_id": "CVE-2026-121810",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-121810",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:110679",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110679",
+        "component": "quay/quay-rhel8:1796290745",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110678",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110678",
+        "component": "quay/quay-rhel8:1796327516",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:106144",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106144",
+        "component": "quay/quay-rhel8:1796047931",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:106676",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106676",
+        "component": "quay/quay-rhel8:1796150070",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-12-02"
+      },
+      {
+        "advisory": "RHSA-2026:108012",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108012",
+        "component": "quay/quay-rhel9:1796227264",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-12-03"
+      },
+      {
+        "advisory": "RHSA-2026:105277",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105277",
+        "component": "quay/quay-rhel9:1795459906",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:110675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110675",
+        "component": "quay/quay-rhel8:1796327080",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-12-08"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:13.103520+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-18T15:23:29Z",
+    "score": 8.1,
+    "severity": "critical",
+    "summary": "nginx: NGINX use-after-free in worker process when using HTTP/3",
+    "unfixed": [
+      {
+        "component": "openshift-pipelines/pipelines-console-plugin-pf5-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Pipelines"
+      },
+      {
+        "component": "openshift-pipelines/pipelines-console-plugin-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Pipelines"
+      },
+      {
+        "component": "openshift-pipelines/pipelines-hub-ui-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Pipelines"
+      }
+    ]
+  },
+  "CVE-2026-121840": {
+    "cve_id": "CVE-2026-121840",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-121840",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:58.792262+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-11T14:00:00Z",
+    "score": 9.1,
+    "severity": "important",
+    "summary": "quarkus-vertx-http: quarkus-vertx-http: Authorization Bypass via Method Precedence Discard in HTTP Security Path Matching",
+    "unfixed": [
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-ddb-streams-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-s3-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-s3-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sns-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sqs-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sqs-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-log-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-timer-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/logic-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat Build of Keycloak"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Build of Keycloak"
+      }
+    ]
+  },
+  "CVE-2026-121844": {
+    "cve_id": "CVE-2026-121844",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-121844",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:112792",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:112792",
+        "component": "quarkus-keycloak-authorization",
+        "product": "Red Hat build of Quarkus 3.33.4.SP4",
+        "release_date": "2026-12-11"
+      },
+      {
+        "advisory": "RHSA-2026:112897",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:112897",
+        "component": "quarkus-keycloak-authorization",
+        "product": "Red Hat build of Quarkus 3.40.1.SP1",
+        "release_date": "2026-12-11"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:19:58.867326+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-11T14:00:00Z",
+    "score": 9.1,
+    "severity": "important",
+    "summary": "quarkus-vertx-http: io.quarkus/quarkus-keycloak-authorization: quarkus-vertx-http: Authorization bypass via path normalization discrepancy with encoded slashes and matrix parameters",
+    "unfixed": [
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-ddb-streams-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-s3-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-s3-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sns-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sqs-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sqs-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-log-sink-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-timer-source-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/logic-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat Build of Keycloak"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Build of Keycloak"
+      }
+    ]
+  },
+  "CVE-2026-123007": {
+    "cve_id": "CVE-2026-123007",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-123007",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-console-plugin-pf5-rhel9:1795608738",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-console-plugin-rhel9:1795607970",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105922",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105922",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796121759",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHEA-2026:104653",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:104653",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796020781",
+        "product": "Red Hat OpenShift Pipelines 1.24",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:110679",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110679",
+        "component": "quay/quay-rhel8:1796290745",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110678",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110678",
+        "component": "quay/quay-rhel8:1796327516",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:106144",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106144",
+        "component": "quay/quay-rhel8:1796047931",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:106676",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106676",
+        "component": "quay/quay-rhel8:1796150070",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-12-02"
+      },
+      {
+        "advisory": "RHSA-2026:108012",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108012",
+        "component": "quay/quay-rhel9:1796227264",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-12-03"
+      },
+      {
+        "advisory": "RHSA-2026:105277",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105277",
+        "component": "quay/quay-rhel9:1795459906",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:103487",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:103487",
+        "component": "quay/quay-rhel9:1795461654",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-25"
+      },
+      {
+        "advisory": "RHSA-2026:110675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110675",
+        "component": "quay/quay-rhel8:1796327080",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHEA-2026:102634",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:102634",
+        "component": "quay/quay-rhel9:1795414099",
+        "product": "Red Hat Quay 5.0",
+        "release_date": "2026-11-23"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:12.989760+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-18T15:23:29Z",
+    "score": 8.1,
+    "severity": "critical",
+    "summary": "nginx: NGINX flow control window overflow in HTTP/2",
+    "unfixed": [
+      {
+        "component": "openshift-pipelines/pipelines-hub-ui-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Pipelines"
+      }
+    ]
+  },
+  "CVE-2026-123158": {
+    "cve_id": "CVE-2026-123158",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-123158",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:16.339872+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-05T15:46:26Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "openssh: OpenSSH: Password authentication bypass via password hash misinterpretation",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-123633": {
+    "cve_id": "CVE-2026-123633",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-123633",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-console-plugin-pf5-rhel9:1795608738",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105845",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105845",
+        "component": "openshift-pipelines/pipelines-console-plugin-rhel9:1795607970",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:105922",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105922",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796121759",
+        "product": "Red Hat OpenShift Pipelines 1.23",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHEA-2026:104653",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:104653",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1796020781",
+        "product": "Red Hat OpenShift Pipelines 1.24",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:110679",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110679",
+        "component": "quay/quay-rhel8:1796290745",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110678",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110678",
+        "component": "quay/quay-rhel8:1796327516",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:106144",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106144",
+        "component": "quay/quay-rhel8:1796047931",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:106676",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106676",
+        "component": "quay/quay-rhel8:1796150070",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-12-02"
+      },
+      {
+        "advisory": "RHSA-2026:108012",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108012",
+        "component": "quay/quay-rhel9:1796227264",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-12-03"
+      },
+      {
+        "advisory": "RHSA-2026:105277",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105277",
+        "component": "quay/quay-rhel9:1795459906",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:103487",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:103487",
+        "component": "quay/quay-rhel9:1795461654",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-25"
+      },
+      {
+        "advisory": "RHSA-2026:110675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110675",
+        "component": "quay/quay-rhel8:1796327080",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHEA-2026:102634",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:102634",
+        "component": "quay/quay-rhel9:1795414099",
+        "product": "Red Hat Quay 5.0",
+        "release_date": "2026-11-23"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:13.327993+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-18T15:23:27Z",
+    "score": 8.1,
+    "severity": "critical",
+    "summary": "nginx: NGINX use-after-free in worker process when using HTTP/2",
+    "unfixed": [
+      {
+        "component": "openshift-pipelines/pipelines-hub-ui-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Pipelines"
+      }
+    ]
+  },
+  "CVE-2026-123710": {
+    "cve_id": "CVE-2026-123710",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-123710",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:99025",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99025",
+        "component": "quay/quay-rhel8:1793993674",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99027",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99027",
+        "component": "quay/quay-rhel8:1793993854",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99024",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99024",
+        "component": "quay/quay-rhel8:1793993848",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99023",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99023",
+        "component": "quay/quay-rhel8:1793993771",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99022",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99022",
+        "component": "quay/quay-rhel9:1793993799",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99026",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99026",
+        "component": "quay/quay-rhel9:1793993778",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99019",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99019",
+        "component": "quay/quay-rhel9:1793993890",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:99021",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:99021",
+        "component": "quay/quay-rhel8:1793993730",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHEA-2026:102634",
+        "advisory_url": "https://access.redhat.com/errata/RHEA-2026:102634",
+        "component": "quay/quay-rhel9:1795414099",
+        "product": "Red Hat Quay 5.0",
+        "release_date": "2026-11-23"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:15.939794+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-11T14:00:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "quay: Red Hat Quay: unauthenticated registry signing-key takeover via service key rotation",
+    "unfixed": []
+  },
+  "CVE-2026-126533": {
+    "cve_id": "CVE-2026-126533",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-126533",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:110674",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110674",
+        "component": "openshift4/ose-hyperkube:1796652149",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110672",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110672",
+        "component": "openshift4/ose-hyperkube-rhel9:1796654827",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110673",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110673",
+        "component": "openshift4/ose-hyperkube-rhel9:1796652498",
+        "product": "Red Hat OpenShift Container Platform 4.16",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110671",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110671",
+        "component": "openshift4/ose-hyperkube-rhel9:1796233287",
+        "product": "Red Hat OpenShift Container Platform 4.18",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108662",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108662",
+        "component": "openshift4/ose-hyperkube-rhel9:1796233329",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108661",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108661",
+        "component": "openshift4/ose-hyperkube-rhel9:1796232220",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108660",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108660",
+        "component": "openshift4/ose-hyperkube-rhel9:1796233310",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108659",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108659",
+        "component": "openshift4/ose-hyperkube-rhel9:1796233518",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108005",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108005",
+        "component": "openshift5/ose-hyperkube-rhel9:1796233342",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-08"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:07.324417+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-08T16:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "kubernetes: k8s.io/client-go: kubernetes: kube-controller-manager service account token disclosure via crafted owner references",
+    "unfixed": [
+      {
+        "component": "openshift4/microshift-bootc-rhel10",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/microshift-bootc-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift5/microshift-bootc-rhel10",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      },
+      {
+        "component": "openshift5/microshift-bootc-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-127227": {
+    "cve_id": "CVE-2026-127227",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-127227",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:115617",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115617",
+        "component": "keycloak-services",
+        "product": "New Red Hat build of Keycloak 26.4.19",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115617",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115617",
+        "component": "rhbk/keycloak-rhel9",
+        "product": "New Red Hat build of Keycloak 26.4.19",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115616",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115616",
+        "component": "rhbk/keycloak-operator-bundle:26.4.19-2",
+        "product": "Red Hat build of Keycloak 26.4",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115616",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115616",
+        "component": "rhbk/keycloak-rhel9:26.4-33",
+        "product": "Red Hat build of Keycloak 26.4",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115616",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115616",
+        "component": "rhbk/keycloak-rhel9-operator:26.4-34",
+        "product": "Red Hat build of Keycloak 26.4",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115627",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115627",
+        "component": "rhbk/keycloak-operator-bundle:26.6.10-2",
+        "product": "Red Hat build of Keycloak 26.6",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115627",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115627",
+        "component": "rhbk/keycloak-rhel9:26.6-28",
+        "product": "Red Hat build of Keycloak 26.6",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115627",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115627",
+        "component": "rhbk/keycloak-rhel9-operator:26.6-29",
+        "product": "Red Hat build of Keycloak 26.6",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115628",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115628",
+        "component": "keycloak-services",
+        "product": "Red Hat build of Keycloak 26.6.10",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115628",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115628",
+        "component": "rhbk/keycloak-rhel9",
+        "product": "Red Hat build of Keycloak 26.6.10",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115640",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115640",
+        "component": "keycloak-services",
+        "product": "Red Hat Single Sign-On 7.6.15",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115640",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115640",
+        "component": "rh-sso7-keycloak",
+        "product": "Red Hat Single Sign-On 7.6.15",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115635",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115635",
+        "component": "rh-sso7-keycloak-0:18.0.22-1.redhat_00002.1.el7sso",
+        "product": "Red Hat Single Sign-On 7.6 for RHEL 7",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115636",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115636",
+        "component": "rh-sso7-keycloak-0:18.0.22-1.redhat_00002.1.el8sso",
+        "product": "Red Hat Single Sign-On 7.6 for RHEL 8",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115637",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115637",
+        "component": "rh-sso7-keycloak-0:18.0.22-1.redhat_00002.1.el9sso",
+        "product": "Red Hat Single Sign-On 7.6 for RHEL 9",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115641",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115641",
+        "component": "rh-sso-7/sso76-openshift-rhel8:7.6-89",
+        "product": "RHEL-8 based Middleware Containers",
+        "release_date": "2026-12-15"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:19:57.346410+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-15T14:30:00Z",
+    "score": 9.6,
+    "severity": "critical",
+    "summary": "keycloak: Account takeover via reusable post-broker login completion state in identity brokering",
+    "unfixed": []
+  },
+  "CVE-2026-127925": {
+    "cve_id": "CVE-2026-127925",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-127925",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113879",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113879",
+        "component": "advanced-cluster-security/rhacs-rhel9-operator:1797186032",
+        "product": "Red Hat Advanced Cluster Security for Kubernetes 5.0",
+        "release_date": "2026-12-13"
+      },
+      {
+        "advisory": "RHSA-2026:113892",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113892",
+        "component": "advanced-cluster-security/rhacs-rhel8-operator:1797185140",
+        "product": "Red Hat Advanced Cluster Security for Kubernetes for IBM Z and LinuxONE 4.10",
+        "release_date": "2026-12-13"
+      },
+      {
+        "advisory": "RHSA-2026:113883",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113883",
+        "component": "advanced-cluster-security/rhacs-rhel9-operator:1797184549",
+        "product": "Red Hat Advanced Cluster Security for Kubernetes for IBM Z and LinuxONE 4.11",
+        "release_date": "2026-12-13"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:19:58.977974+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-11T09:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "rhacs-operator: rhacs-operator SecuredCluster/Sensor cluster-wide privilege escalation through OLM role aggregation",
+    "unfixed": []
+  },
+  "CVE-2026-129483": {
+    "cve_id": "CVE-2026-129483",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-129483",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:14.735317+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-15T13:47:23Z",
+    "score": 9.1,
+    "severity": "important",
+    "summary": "cyrus-sasl: Cyrus SASL through 2.1.28 SRP Authentication Bypass via plugins/srp.c",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-132825": {
+    "cve_id": "CVE-2026-132825",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-132825",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113700",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113700",
+        "component": "openshift/ose-rhel-coreos-9:4.19.9.6.202612101827-0",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:113686",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113686",
+        "component": "openshift/ose-rhel-coreos-9:4.20.9.6.202612101759-0",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:113695",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113695",
+        "component": "openshift/ose-rhel-coreos-9:4.21.9.6.202612102151-0",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:113670",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113670",
+        "component": "openshift/ose-rhel-coreos-9:4.22.9.8.202612101043-0",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:113675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113675",
+        "component": "openshift/ose-rhel-coreos-9:5.0.9.8.202612101020-0",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-15"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:12.221991+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-19T06:34:26Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "ruby: ruby: Heap-based buffer overflow via string case conversion",
+    "unfixed": []
+  },
+  "CVE-2026-133354": {
+    "cve_id": "CVE-2026-133354",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-133354",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113735",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113735",
+        "component": "openshift4/ose-operator-lifecycle-manager:1797039476",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113727",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113727",
+        "component": "openshift4/ose-operator-lifecycle-manager:1796984260",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:115817",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115817",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1797307425",
+        "product": "Red Hat OpenShift Container Platform 4.18",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113701",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113701",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796892107",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113687",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113687",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796926225",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113696",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113696",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796937132",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113671",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113671",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796792254",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:108005",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108005",
+        "component": "openshift5/ose-operator-lifecycle-manager-rhel9:1796320552",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:117886",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:117886",
+        "component": "openshift-pipelines/pipelines-rhel9-operator:1797393897",
+        "product": "Red Hat OpenShift Pipelines 1.24",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:117908",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:117908",
+        "component": "openshift-pipelines/pipelines-operator-bundle:1797491284",
+        "product": "Red Hat OpenShift Pipelines 1.24",
+        "release_date": "2026-12-17"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:07.784380+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-08T08:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "openshift4/ose-operator-lifecycle-manager: openshift4/ose-operator-lifecycle-manager-rhel9: openshift5/ose-operator-lifecycle-manager-rhel9: rhoai/odh-rhel9-operator: OLMv0 role aggregation allows namespace-scoped users to escalate privileges through operator custom resources",
+    "unfixed": []
+  },
+  "CVE-2026-133557": {
+    "cve_id": "CVE-2026-133557",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-133557",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:01.369762+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-09T12:00:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "unbound: Possible arbitrary code execution via the DNS-over-QUIC acknowledgment",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-133569": {
+    "cve_id": "CVE-2026-133569",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-133569",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:01.137681+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-09T12:00:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "Unbound: Possible arbitrary code execution when jostling a DNS-over-QUIC stream",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-137827": {
+    "cve_id": "CVE-2026-137827",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-137827",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:115664",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115664",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1797230799",
+        "product": "Red Hat OpenShift GitOps 1.21",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115665",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115665",
+        "component": "openshift-gitops-1/console-plugin-4-18-rhel9:1797230728",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:115665",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115665",
+        "component": "openshift-gitops-1/console-plugin-rhel9:1797230706",
+        "product": "Red Hat OpenShift GitOps 1.22",
+        "release_date": "2026-12-15"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:07.171209+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-08T17:06:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "mod_http2: httpd: mod_http2: race condition in host name lookups can lead to heap corruption and possible RCE",
+    "unfixed": []
+  },
+  "CVE-2026-139120": {
+    "cve_id": "CVE-2026-139120",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-139120",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113726",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113726",
+        "component": "openshift/ose-rhel-coreos-9:414.92.202612121047-0",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:115060",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115060",
+        "component": "openshift/ose-rhel-coreos-9:4.19.9.6.202612141802-0",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-12-16"
+      },
+      {
+        "advisory": "RHSA-2026:115054",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115054",
+        "component": "openshift/ose-rhel-coreos-9:4.20.9.6.202612141445-0",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-12-16"
+      },
+      {
+        "advisory": "RHSA-2026:115044",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115044",
+        "component": "openshift/ose-rhel-coreos-9:4.21.9.6.202612150658-0",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-12-16"
+      },
+      {
+        "advisory": "RHSA-2026:115013",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115013",
+        "component": "openshift/ose-rhel-coreos-9:4.22.9.8.202612141116-0",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-16"
+      },
+      {
+        "advisory": "RHSA-2026:115074",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115074",
+        "component": "openshift/ose-rhel-coreos-9:5.0.9.8.202612150356-0",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-16"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:10.046288+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-30T13:31:46Z",
+    "score": 9.8,
+    "severity": "important",
+    "summary": "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-139281": {
+    "cve_id": "CVE-2026-139281",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-139281",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113734",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113734",
+        "component": "openshift/ose-rhel-coreos-8:412.86.202612111724-0",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113726",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113726",
+        "component": "openshift/ose-rhel-coreos-9:414.92.202612121047-0",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-17"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:09.812245+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-30T13:33:18Z",
+    "score": 9.1,
+    "severity": "critical",
+    "summary": "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-140094": {
+    "cve_id": "CVE-2026-140094",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-140094",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113735",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113735",
+        "component": "openshift4/ose-openshift-apiserver-rhel8:1796937797",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113727",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113727",
+        "component": "openshift4/ose-openshift-apiserver-rhel8:1796871845",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:115817",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:115817",
+        "component": "openshift4/ose-openshift-apiserver-rhel9:1797309757",
+        "product": "Red Hat OpenShift Container Platform 4.18",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113701",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113701",
+        "component": "openshift4/ose-openshift-apiserver-rhel9:1796892269",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113687",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113687",
+        "component": "openshift4/ose-openshift-apiserver-rhel9:1796923901",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113696",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113696",
+        "component": "openshift4/ose-openshift-apiserver-rhel9:1796934238",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113671",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113671",
+        "component": "openshift4/ose-openshift-apiserver-rhel9:1796751028",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-14"
+      },
+      {
+        "advisory": "RHSA-2026:113676",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113676",
+        "component": "openshift5/ose-openshift-apiserver-rhel9:1796888715",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-14"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:10.396607+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-30T00:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "openshift-apiserver: OpenShift: unauthorized TemplateInstance spec.requester.groups privilege escalation",
+    "unfixed": [
+      {
+        "component": "openshift4/ose-cluster-openshift-apiserver-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-cluster-openshift-apiserver-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift5/ose-cluster-openshift-apiserver-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-141373": {
+    "cve_id": "CVE-2026-141373",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-141373",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:110674",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110674",
+        "component": "openshift4/ose-operator-lifecycle-manager:1796651722",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110672",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110672",
+        "component": "openshift4/ose-operator-lifecycle-manager:1796658817",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110673",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110673",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796652863",
+        "product": "Red Hat OpenShift Container Platform 4.16",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110671",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110671",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796242144",
+        "product": "Red Hat OpenShift Container Platform 4.18",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108662",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108662",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796241942",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108661",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108661",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796242137",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108660",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108660",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796242223",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108659",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108659",
+        "component": "openshift4/ose-operator-lifecycle-manager-rhel9:1796242397",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:108005",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108005",
+        "component": "openshift5/ose-operator-lifecycle-manager-rhel9:1796320552",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-08"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:07.538587+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-08T16:00:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "operator-framework-olm, k8s.io/client-go: operator-framework-olm: catalog-operator service account token disclosure via crafted owner references",
+    "unfixed": [
+      {
+        "component": "openshift4/ose-cluster-olm-operator-rhel8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-cluster-olm-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-olm-rukpak-rhel8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-olm-rukpak-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-operator-framework-tools-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift5/ose-cluster-olm-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      },
+      {
+        "component": "openshift5/ose-operator-framework-tools-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-141380": {
+    "cve_id": "CVE-2026-141380",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-141380",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:09.308805+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-01T23:59:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "telnet: telnet: Privilege escalation via environment variable injection",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-143060": {
+    "cve_id": "CVE-2026-143060",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-143060",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:08.928633+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-03T09:18:38Z",
+    "score": 9.1,
+    "severity": "critical",
+    "summary": "kernel: kernel: ksmbd: Unauthorized file access via improper access control evaluation",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-144304": {
+    "cve_id": "CVE-2026-144304",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-144304",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:110679",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110679",
+        "component": "quay/quay-rhel8:1796290745",
+        "product": "Red Hat Quay 3.10",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:110678",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110678",
+        "component": "quay/quay-rhel8:1796327516",
+        "product": "Red Hat Quay 3.12",
+        "release_date": "2026-12-08"
+      },
+      {
+        "advisory": "RHSA-2026:106144",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106144",
+        "component": "quay/quay-rhel8:1796047931",
+        "product": "Red Hat Quay 3.14",
+        "release_date": "2026-12-01"
+      },
+      {
+        "advisory": "RHSA-2026:106676",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:106676",
+        "component": "quay/quay-rhel8:1796150070",
+        "product": "Red Hat Quay 3.15",
+        "release_date": "2026-12-02"
+      },
+      {
+        "advisory": "RHSA-2026:108012",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:108012",
+        "component": "quay/quay-rhel9:1796227264",
+        "product": "Red Hat Quay 3.16",
+        "release_date": "2026-12-03"
+      },
+      {
+        "advisory": "RHSA-2026:105277",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:105277",
+        "component": "quay/quay-rhel9:1795459906",
+        "product": "Red Hat Quay 3.17",
+        "release_date": "2026-11-30"
+      },
+      {
+        "advisory": "RHSA-2026:103487",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:103487",
+        "component": "quay/quay-rhel9:1795461654",
+        "product": "Red Hat Quay 3.18",
+        "release_date": "2026-11-25"
+      },
+      {
+        "advisory": "RHSA-2026:110675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:110675",
+        "component": "quay/quay-rhel8:1796327080",
+        "product": "Red Hat Quay 3.9",
+        "release_date": "2026-12-08"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:23.180305+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-20T11:30:00Z",
+    "score": 6.8,
+    "severity": "critical",
+    "summary": "python-certifi: Certifi: Distrust eMudhra intermediate CA certificates due to security concerns",
+    "unfixed": [
+      {
+        "component": "openshift-sandboxed-containers/osc-podvm-builder-rhel9",
+        "fix_state": "Affected",
+        "product": "Confidential Compute Attestation"
+      },
+      {
+        "component": "rhmtc/openshift-migration-rhel8-operator",
+        "fix_state": "Affected",
+        "product": "Migration Toolkit for Containers"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-agentic-sandbox-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-ocp-rag-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-service-api-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-to-dataverse-exporter-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed-tech-preview/lightspeed-rag-tool-rhel9",
+        "fix_state": "Will not fix",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-service-api-rhel9",
+        "fix_state": "Affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed-tech-preview/lightspeed-rag-tool-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-service-mesh/kiali-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "OpenShift Service Mesh 3"
+      },
+      {
+        "component": "rhacm2/volsync-operator-bundle",
+        "fix_state": "Not affected",
+        "product": "Red Hat Advanced Cluster Management for Kubernetes 2"
+      },
+      {
+        "component": "rhacm2/volsync-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Advanced Cluster Management for Kubernetes 2"
+      },
+      {
+        "component": "openshift4/ose-ansible-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/ose-olm-catalogd-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift5/ose-ansible-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      },
+      {
+        "component": "quay/quay-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Quay 5"
+      }
+    ]
+  },
+  "CVE-2026-146213": {
+    "cve_id": "CVE-2026-146213",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-146213",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:51.736492+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-16T16:03:39Z",
+    "score": 9.8,
+    "severity": "important",
+    "summary": "kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-147429": {
+    "cve_id": "CVE-2026-147429",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-147429",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:07.686599+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-08T12:00:00Z",
+    "score": 9.1,
+    "severity": "important",
+    "summary": "io.netty/netty-handler: io.netty/netty-codec-quic: Netty: mTLS bypass via cross-context TLS session resumption in the OpenSSL/tcnative provider: a hardcoded constant session_id_context lets a no-client-cert session resume into a ClientAuth.REQUIRE context when session-ticket keys are shared across contexts.",
+    "unfixed": [
+      {
+        "component": "openshift-serverless-1/kn-ekb-dispatcher-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-ekb-receiver-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-ddb-streams-source-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-s3-sink-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-s3-source-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sns-sink-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sqs-sink-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-aws-sqs-source-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-log-sink-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "openshift-serverless-1/kn-eventing-integrations-timer-source-rhel9",
+        "fix_state": "Not affected",
+        "product": "OpenShift Serverless"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat Build of Keycloak"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Build of Keycloak"
+      }
+    ]
+  },
+  "CVE-2026-150496": {
+    "cve_id": "CVE-2026-150496",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-150496",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:00.920953+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-09T16:16:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "openshift-lightspeed/lightspeed-rhel9-operator: openshift-lightspeed/lightspeed-agentic-rhel9-operator: lightspeed-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+    "unfixed": [
+      {
+        "component": "openshift-lightspeed/lightspeed-agentic-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "OpenShift Lightspeed"
+      },
+      {
+        "component": "openshift-lightspeed/lightspeed-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "OpenShift Lightspeed"
+      }
+    ]
+  },
+  "CVE-2026-151973": {
+    "cve_id": "CVE-2026-151973",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-151973",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:57.712939+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-14T22:23:42Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "net-snmp: net-snmp: Arbitrary command execution via missing access control in snmpd",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-152697": {
+    "cve_id": "CVE-2026-152697",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-152697",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:58.037172+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-14T15:30:09Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "compliance/openshift-compliance-rhel8-operator: compliance-operator: OLMv0 RBAC aggregation authorization review and hardening",
+    "unfixed": [
+      {
+        "component": "compliance/openshift-compliance-rhel8-operator",
+        "fix_state": "Affected",
+        "product": "Compliance Operator"
+      }
+    ]
+  },
+  "CVE-2026-152749": {
+    "cve_id": "CVE-2026-152749",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-152749",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:00.335514+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-09T16:16:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "compliance/openshift-security-profiles-rhel8-operator: security-profiles-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+    "unfixed": [
+      {
+        "component": "compliance/openshift-security-profiles-rhel8-operator",
+        "fix_state": "Affected",
+        "product": "Security Profiles Operator"
+      }
+    ]
+  },
+  "CVE-2026-154329": {
+    "cve_id": "CVE-2026-154329",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-154329",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:59.914760+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-09T16:16:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "openshift-logging/cluster-logging-rhel9-operator: cluster-logging-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+    "unfixed": [
+      {
+        "component": "openshift-logging/cluster-logging-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Logging Subsystem for Red Hat OpenShift"
+      }
+    ]
+  },
+  "CVE-2026-154890": {
+    "cve_id": "CVE-2026-154890",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-154890",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:51.407186+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-17T07:02:22Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "odf-csi-addons-operator: odf-external-snapshotter-operator: rook-ceph-operator: odr-volsync-plugin-operator: ramen: ocs-operator: ocs-client-operator: odf-multicluster-orchestrator: mcg-rhel9-operator: openshift-data-foundation: Privilege escalation via OLMv0 role aggregation in ODF operators",
+    "unfixed": [
+      {
+        "component": "odf4/devicefinder-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/mcg-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/ocs-client-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/ocs-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odf-cli-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odf-csi-addons-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odf-external-snapshotter-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odf-multicluster-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odf-rhel9-operator",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odr-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odr-volsync-plugin-mover-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/odr-volsync-plugin-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf4/rook-ceph-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf5/mcg-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 5"
+      },
+      {
+        "component": "odf5/rook-ceph-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 5"
+      }
+    ]
+  },
+  "CVE-2026-155150": {
+    "cve_id": "CVE-2026-155150",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-155150",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:19:59.345562+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-09T16:16:00Z",
+    "score": 9.9,
+    "severity": "important",
+    "summary": "openshift4/topology-aware-lifecycle-manager-rhel8-operator: openshift4/topology-aware-lifecycle-manager-rhel9-operator: openshift5/topology-aware-lifecycle-manager-rhel9-operator: cluster-group-upgrades-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+    "unfixed": [
+      {
+        "component": "openshift4/topology-aware-lifecycle-manager-rhel8-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift4/topology-aware-lifecycle-manager-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift5/topology-aware-lifecycle-manager-rhel9-operator",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  },
+  "CVE-2026-71885": {
+    "cve_id": "CVE-2026-71885",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-71885",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:26.804025+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-03T08:51:53Z",
+    "score": null,
+    "severity": "critical",
+    "summary": "org.bouncycastle/bcmls-jdk18on: MLS X.509 credential not bound to the LeafNode signature key",
+    "unfixed": [
+      {
+        "component": "keycloak/rhbk-openshift-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Build of Keycloak"
+      },
+      {
+        "component": "rhbk/keycloak-rhel9",
+        "fix_state": "Not affected",
+        "product": "Red Hat Build of Keycloak"
+      },
+      {
+        "component": "jboss-eap-7/eap74-els-openjdk11-openshift-rhel8",
+        "fix_state": "Not affected",
+        "product": "Red Hat JBoss Enterprise Application Platform 7"
+      },
+      {
+        "component": "jboss-eap-7/eap74-els-openjdk17-openshift-rhel8",
+        "fix_state": "Not affected",
+        "product": "Red Hat JBoss Enterprise Application Platform 7"
+      },
+      {
+        "component": "jboss-eap-7/eap74-els-openjdk8-openshift-rhel8",
+        "fix_state": "Not affected",
+        "product": "Red Hat JBoss Enterprise Application Platform 7"
+      }
+    ]
+  },
+  "CVE-2026-86329": {
+    "cve_id": "CVE-2026-86329",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-86329",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:07.949176+00:00",
+    "matched_target": true,
+    "public_date": "2026-12-08T07:38:32Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "noobaa-core: noobaa-core: Authentication bypass via unauthenticated account creation in account_api",
+    "unfixed": [
+      {
+        "component": "odf4/mcg-core-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 4"
+      },
+      {
+        "component": "odf5/mcg-core-rhel9",
+        "fix_state": "Affected",
+        "product": "Red Hat Openshift Data Foundation 5"
+      }
+    ]
+  },
+  "CVE-2026-89078": {
+    "cve_id": "CVE-2026-89078",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-89078",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:30.854332+00:00",
+    "matched_target": true,
+    "public_date": "2026-09-23T23:05:20Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "ruby: double free issue in regular expression parser",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-93577": {
+    "cve_id": "CVE-2026-93577",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-93577",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:30.936457+00:00",
+    "matched_target": true,
+    "public_date": "2026-09-23T23:04:45Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "ruby: integer overflow issue in regular expression compiler",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-97229": {
+    "cve_id": "CVE-2026-97229",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-97229",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:25.348317+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-13T01:05:46Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "ruby: integer overflow issue in CI/CD regular expression compiler",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-97631": {
+    "cve_id": "CVE-2026-97631",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-97631",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:21.533044+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-22T16:32:27Z",
+    "score": 8.8,
+    "severity": "critical",
+    "summary": "edk2: Pre-boot RCE in EDK II PXE driver",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-98432": {
+    "cve_id": "CVE-2026-98432",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-98432",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:95416",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95416",
+        "component": "openshift/ose-rhel-coreos-8:412.86.202611041725-0",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:95745",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95745",
+        "component": "openshift/ose-rhel-coreos-9:413.92.202611041925-0",
+        "product": "Red Hat OpenShift Container Platform 4.13",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:95508",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95508",
+        "component": "openshift/ose-rhel-coreos-9:414.92.202611040941-0",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:95755",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95755",
+        "component": "openshift/ose-rhel-coreos-9:415.92.202611051005-0",
+        "product": "Red Hat OpenShift Container Platform 4.15",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:95229",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95229",
+        "component": "openshift/ose-rhel-coreos-9:416.94.202611031928-0",
+        "product": "Red Hat OpenShift Container Platform 4.16",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:96282",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:96282",
+        "component": "openshift/ose-rhel-coreos-9:417.94.202611061051-0",
+        "product": "Red Hat OpenShift Container Platform 4.17",
+        "release_date": "2026-11-11"
+      },
+      {
+        "advisory": "RHSA-2026:95104",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95104",
+        "component": "openshift/ose-rhel-coreos-9:418.94.202611030931-0",
+        "product": "Red Hat OpenShift Container Platform 4.18",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:95523",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95523",
+        "component": "openshift/ose-rhel-coreos-9:4.19.9.6.202611041921-0",
+        "product": "Red Hat OpenShift Container Platform 4.19",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:95377",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95377",
+        "component": "openshift/ose-rhel-coreos-9:4.20.9.6.202611042002-0",
+        "product": "Red Hat OpenShift Container Platform 4.20",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:95408",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95408",
+        "component": "openshift/ose-rhel-coreos-9:4.21.9.6.202611042115-0",
+        "product": "Red Hat OpenShift Container Platform 4.21",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:95346",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:95346",
+        "component": "openshift/ose-rhel-coreos-9:4.22.9.8.202611032353-0",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-11-06"
+      },
+      {
+        "advisory": "RHSA-2026:94537",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94537",
+        "component": "openshift/ose-rhel-coreos-10:5.0.10.2.202611022203-0",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-11-09"
+      },
+      {
+        "advisory": "RHSA-2026:94537",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:94537",
+        "component": "openshift/ose-rhel-coreos-9:5.0.10.2.202611022203-0",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-11-09"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:23.438547+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-15T00:00:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "kernel: ipv4: free inet_opt and ireq_opt after an RCU grace period",
+    "unfixed": []
+  },
+  "CVE-2026-99083": {
+    "cve_id": "CVE-2026-99083",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-99083",
+    "fixed": [],
+    "fixes_available": false,
+    "last_checked": "2026-12-18T16:20:21.226463+00:00",
+    "matched_target": true,
+    "public_date": "2026-10-23T00:00:00Z",
+    "score": 9.8,
+    "severity": "critical",
+    "summary": "kernel: ksmbd: fix heap out-of-bounds write in krb5_authenticate()",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-8",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      },
+      {
+        "component": "openshift/ose-rhel-coreos-9",
+        "fix_state": "Not affected",
+        "product": "Red Hat OpenShift Container Platform 4"
+      }
+    ]
+  },
+  "CVE-2026-99362": {
+    "cve_id": "CVE-2026-99362",
+    "cve_url": "https://access.redhat.com/security/cve/CVE-2026-99362",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:113734",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113734",
+        "component": "openshift/ose-rhel-coreos-8:412.86.202612111724-0",
+        "product": "Red Hat OpenShift Container Platform 4.12",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113726",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113726",
+        "component": "openshift/ose-rhel-coreos-9:414.92.202612121047-0",
+        "product": "Red Hat OpenShift Container Platform 4.14",
+        "release_date": "2026-12-17"
+      },
+      {
+        "advisory": "RHSA-2026:113670",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113670",
+        "component": "openshift/ose-rhel-coreos-9:4.22.9.8.202612101043-0",
+        "product": "Red Hat OpenShift Container Platform 4.22",
+        "release_date": "2026-12-15"
+      },
+      {
+        "advisory": "RHSA-2026:113675",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:113675",
+        "component": "openshift/ose-rhel-coreos-9:5.0.9.8.202612101020-0",
+        "product": "Red Hat OpenShift Container Platform 5.0",
+        "release_date": "2026-12-15"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-18T16:20:11.885549+00:00",
+    "matched_target": true,
+    "public_date": "2026-11-19T14:22:44Z",
+    "score": 9.4,
+    "severity": "critical",
+    "summary": "kernel: kernel: Out-of-bounds write in nfsd via crafted SEQUENCE compound requests",
+    "unfixed": [
+      {
+        "component": "openshift/ose-rhel-coreos-10",
+        "fix_state": "Affected",
+        "product": "Red Hat OpenShift Container Platform 5"
+      }
+    ]
+  }
+}
