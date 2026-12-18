@@ -1,432 +1,495 @@
 #!/usr/bin/env python3
+from __future__ import annotations
+
 import argparse
 import datetime
 import json
 import os
-import re
-import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
-# ---------------------------------------------------------------------------
-# Configuration (can also be overridden via environment variables)
-# ---------------------------------------------------------------------------
-MINOR_VERSIONS = os.getenv("MINOR_VERSIONS", "4.18,4.19,4.20,4.21,4.22,5.0")
-CHANNELS = ["stable", "fast", "candidate", "eus"]
-ARCH = os.getenv("OCP_ARCH", "amd64")  # e.g., amd64, arm64, ppc64le, s390x
-CACHE_FILE = os.getenv("OCP_CACHE_FILE", "ocp-release")
-CACHE_MAX_AGE_SECONDS = 24 * 60 * 60  # 24 hours
+API_LIST = "https://access.redhat.com/hydra/rest/securitydata/cve.json"
+API_DETAIL = "https://access.redhat.com/hydra/rest/securitydata/cve/{cve_id}.json"
+DEFAULT_STATE_FILE = "tracked_cves.json"
+DEFAULT_REPORT_FILE = "cve-report.md"
 
-API_BASE = "https://api.openshift.com/api/upgrades_info/v1/graph"
-LIFECYCLE_API = (
-    "https://access.redhat.com/product-life-cycles/api/v1/products"
-    "?name=Red%20Hat%20OpenShift%20Container%20Platform"
-)
-
-REPORT_HEADER = "- Summary of Latest OCP Product Lifecycle Updates (stable channel)"
-
-REPORT_FOOTER = """\
-Information on Lifecycle can be found: [Red Hat OpenShift Container Platform Life Cycle Policy](https://access.redhat.com/support/policy/updates/openshift)
-
-&nbsp;
-
-### What's new with Red Hat OpenShift Service on AWS (ROSA)
-- New changes and updates for ROSA can be found [here](https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/4/html/whats_new/rosa-whats-new)
-
-### What's new with Azure Red Hat OpenShift (ARO)
-- New changes and updates for ARO can be found [here](https://learn.microsoft.com/en-us/azure/openshift/azure-redhat-openshift-release-notes)
-"""
-
-OSC8_RE = re.compile(r"\033]8;[^;]*;[^\033]*\033\\")
-
-
-def make_link(text: str, url: str) -> str:
-    """Wrap text in an OSC 8 clickable terminal hyperlink."""
-    if not url or url == "N/A":
-        return text
-    return f"\033]8;;{url}\033\\{text}\033]8;;\033\\"
+# Component/package prefixes matched case-insensitively against
+# `package` (affected_release) and `package_name` (package_state) only.
+TARGET_COMPONENTS = [
+    # OCP 4 & 5
+    "openshift4/",
+    "openshift5/",
+    "ose-",
+    "openshift-",
+    # Quay
+    "quay/",
+    "quay-",
+    # ACS (Advanced Cluster Security)
+    "advanced-cluster-security/",
+    "rhacs-",
+    # ACM (Advanced Cluster Management)
+    "rhacm2/",
+    "multicluster-engine/",
+    "acm-",
+    # ODF / OCS (Data Foundation)
+    "odf4/",
+    "ocs4/",
+    "rhocs",
+    "rook-ceph",
+    "mcg-",
+    # Keycloak
+    "rhbk/",
+    "keycloak",
+]
 
 
-def visible_len(text: str) -> int:
-    """Return string length excluding invisible OSC 8 escape sequences."""
-    return len(OSC8_RE.sub("", text))
-
-
-def semver_key(version: str):
-    """Parse a version string (e.g. '4.22.25', '4.21.0-rc.1') into a sortable tuple."""
-    m = re.match(r"^(\d+)\.(\d+)\.(\d+)(?:-(.+))?$", version)
-    if not m:
-        return (0, 0, 0, 0, ())
-    major, minor, patch = int(m.group(1)), int(m.group(2)), int(m.group(3))
-    prerelease = m.group(4)
-
-    if prerelease is None:
-        return (major, minor, patch, 1, ())
-
-    parts = [
-        (0, int(p)) if p.isdigit() else (1, p)
-        for p in prerelease.split(".")
-    ]
-    return (major, minor, patch, 0, tuple(parts))
-
-
-def format_ordinal_date(date_str: str) -> str:
-    """Convert ISO date '2026-12-08' to '8th December 2026'."""
-    try:
-        dt = datetime.date.fromisoformat(date_str[:10])
-    except ValueError:
-        return date_str
-    day = dt.day
-    suffix = "th" if 11 <= day <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
-    return f"{day}{suffix} {dt.strftime('%B %Y')}"
-
-
-def fetch_lifecycle_phases() -> dict[str, list[dict[str, str]]]:
-    """
-    Dynamically fetch OpenShift Container Platform lifecycle phases from
-    Red Hat's public Product Life Cycles API.
-    Returns: { "4.18": [{"name": "Full support", "end_date": "2025-09-17"}, ...], ... }
-    """
-    req = urllib.request.Request(
-        LIFECYCLE_API,
-        headers={
-            "Accept": "application/json",
-            "User-Agent": "ocp-release-checker/2.2",
-        },
-    )
-    lifecycle_map: dict[str, list[dict[str, str]]] = {}
-
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
-    except Exception:
-        return lifecycle_map
-
-    for product in payload.get("data", []):
-        for ver_entry in product.get("versions", []):
-            ver_name = str(ver_entry.get("name", "")).strip()
-            if not re.match(r"^\d+\.\d+$", ver_name):
-                continue
-
-            phases = []
-            for phase in ver_entry.get("phases", []):
-                name = phase.get("name")
-                end_date = phase.get("date")
-                if not name or not end_date or str(name).lower() == "general availability":
-                    continue
-                phases.append(
-                    {
-                        "name": str(name).strip(),
-                        "end_date": str(end_date)[:10],
-                    }
-                )
-
-            if phases:
-                phases.sort(key=lambda p: p["end_date"])
-                lifecycle_map[ver_name] = phases
-
-    return lifecycle_map
-
-
-def get_maintenance_phase(minor: str, lifecycle_phases: dict[str, list[dict[str, str]]]) -> str:
-    """Determine the current maintenance phase for a minor version from lifecycle data."""
-    today = datetime.date.today().isoformat()
-    phases = lifecycle_phases.get(minor)
-    if not phases:
-        return "Support phase TBD"
-
-    for phase in phases:
-        if today <= phase["end_date"]:
-            return phase["name"]
-    return "End of life"
-
-
-def get_errata_release_date(errata_url: str) -> str:
-    """
-    Retrieve the release/issued date for a Red Hat errata URL by checking:
-    1. The public errata HTML page for 'Issued: YYYY-MM-DD'
-    2. The CVRF Security Data API as a fallback for RHSAs
-    """
-    if not errata_url or errata_url == "N/A":
-        return "Unknown Date"
-
-    # Method 1: Parse 'Issued: YYYY-MM-DD' directly from the errata page
-    req = urllib.request.Request(
-        errata_url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (compatible; ocp-release-checker/2.2)",
-            "Accept": "text/html",
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            html = resp.read().decode("utf-8", errors="ignore")
-            m_date = re.search(
-                r"Issued:?\s*(?:<[^>]+>\s*)*(\d{4}-\d{2}-\d{2})", html, re.IGNORECASE
-            )
-            if m_date:
-                return format_ordinal_date(m_date.group(1))
-    except Exception:
-        pass
-
-    # Method 2: Fallback to Red Hat Security Data API (CVRF) for RHSAs
-    m = re.search(r"(RHSA-\d{4}:\d+)", errata_url)
-    if m:
-        advisory_id = m.group(1)
-        api_url = f"https://access.redhat.com/hydra/rest/securitydata/cvrf/{advisory_id}.json"
-        req = urllib.request.Request(
-            api_url,
-            headers={"User-Agent": "ocp-release-checker/2.2"},
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                doc = data.get("cvrfdoc", data)
-                init_date = doc.get("document_tracking", {}).get("initial_release_date")
-                if init_date:
-                    return format_ordinal_date(init_date)
-        except Exception:
-            pass
-
-    return "Unknown Date"
-
-
-def get_latest_release(channel: str, minor: str, arch: str = "amd64") -> tuple[str, str]:
-    """
-    Query the Red Hat Cincinnati graph API for a specific channel and minor version.
-    Returns (latest_version, errata_url).
-    """
-    channel_name = f"{channel}-{minor}"
-    params = urllib.parse.urlencode({"channel": channel_name, "arch": arch})
-    url = f"{API_BASE}?{params}"
-
+def fetch_json(url: str) -> dict | list:
     req = urllib.request.Request(
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "ocp-release-checker/2.2",
+            "User-Agent": "cve-tracker/4.2",
         },
     )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
+
+def parse_iso_utc(date_str: str | None) -> datetime.datetime | None:
+    if not date_str:
+        return None
     try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        if e.code in (400, 404):
-            return ("N/A", "N/A")
-        return (f"HTTP {e.code}", "N/A")
-    except Exception as e:
-        return (f"ERR ({type(e).__name__})", "N/A")
-
-    nodes = data.get("nodes", [])
-    prefix = f"{minor}."
-    matching_nodes = [
-        node
-        for node in nodes
-        if isinstance(node.get("version"), str) and node["version"].startswith(prefix)
-    ]
-
-    if not matching_nodes:
-        return ("N/A", "N/A")
-
-    latest_node = max(matching_nodes, key=lambda n: semver_key(n["version"]))
-    version = latest_node["version"]
-    errata_url = latest_node.get("metadata", {}).get("url") or "N/A"
-    return (version, errata_url)
+        normalized = date_str.replace("Z", "+00:00")
+        dt = datetime.datetime.fromisoformat(normalized)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        return dt.astimezone(datetime.timezone.utc)
+    except ValueError:
+        return None
 
 
-def is_cache_valid(cache_path: str, max_age_seconds: int = CACHE_MAX_AGE_SECONDS) -> bool:
-    """Return True if the cache file exists and is younger than max_age_seconds."""
-    if not os.path.exists(cache_path):
-        return False
-    age = time.time() - os.path.getmtime(cache_path)
-    return age < max_age_seconds
+def get_cvss_score(item: dict) -> float | None:
+    for key in ("cvss3_score", "cvss_score"):
+        val = item.get(key)
+        if val is not None:
+            try:
+                return float(val)
+            except (TypeError, ValueError):
+                pass
+    return None
 
 
-def fetch_and_write_cache(cache_path: str, minors: list[str], channels: list[str], arch: str) -> None:
-    """Fetch all release data, errata dates, and lifecycle phases, then write to cache_path."""
-    print(f"Fetching fresh data from Red Hat APIs (arch={arch})...")
-    lifecycle_phases = fetch_lifecycle_phases()
+def advisory_to_url(advisory: str) -> str:
+    if not advisory:
+        return "N/A"
+    if advisory.startswith("http"):
+        return advisory
+    return f"https://access.redhat.com/errata/{advisory}"
 
-    releases: dict[str, dict[str, str]] = {}
-    errata: dict[str, dict[str, str]] = {}
 
-    for minor in minors:
-        releases[minor] = {}
-        for ch in channels:
-            version, errata_url = get_latest_release(ch, minor, arch)
-            releases[minor][ch] = version
+def matches_target_component(
+    component: str, prefixes: list[str] = TARGET_COMPONENTS
+) -> bool:
+    c = component.lower()
+    return any(p in c for p in prefixes)
 
-            if re.match(r"^\d+\.\d+\.\d+", version):
-                if version not in errata or errata[version]["url"] == "N/A":
-                    errata[version] = {
-                        "url": errata_url,
-                        "release_date": get_errata_release_date(errata_url),
-                    }
 
-    payload = {
-        "fetched_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "arch": arch,
-        "minors": minors,
-        "channels": channels,
-        "releases": releases,
-        "errata": errata,
-        "lifecycle_phases": lifecycle_phases,
+def md_escape(text: str) -> str:
+    """Keep Markdown table cells intact by collapsing newlines and escaping pipes."""
+    return " ".join(str(text).split()).replace("|", "\\|")
+
+
+def md_link(text: str, url: str) -> str:
+    """Return an HTML anchor tag that opens in a new tab."""
+    return f'<a href="{url}" target="_blank" rel="noopener noreferrer">{md_escape(text)}</a>'
+
+
+def extract_cve_snapshot(detail: dict, fallback_summary: dict | None = None) -> dict:
+    """
+    Normalize a CVE detail payload into a compact dict filtered strictly
+    by target component/package names.
+    """
+    summary = fallback_summary or {}
+    cve_id = detail.get("name") or summary.get("CVE") or "UNKNOWN"
+    severity = str(
+        detail.get("threat_severity") or summary.get("severity") or "unknown"
+    ).strip().lower()
+
+    cvss3 = detail.get("cvss3", {})
+    score = None
+    if isinstance(cvss3, dict) and cvss3.get("cvss3_base_score") is not None:
+        try:
+            score = float(cvss3["cvss3_base_score"])
+        except (TypeError, ValueError):
+            pass
+    if score is None:
+        score = get_cvss_score(summary)
+
+    pub_date = detail.get("public_date") or summary.get("public_date") or "N/A"
+    bz_desc = ""
+    if isinstance(detail.get("bugzilla"), dict):
+        bz_desc = detail["bugzilla"].get("description") or ""
+
+    fixed_items = []
+    seen_fixed = set()
+    for rel in detail.get("affected_release") or []:
+        product = rel.get("product_name", "")
+        pkg = rel.get("package", "")
+        if pkg and matches_target_component(pkg):
+            advisory = rel.get("advisory", "")
+            dedup_key = (pkg, advisory)
+            if dedup_key in seen_fixed:
+                continue
+            seen_fixed.add(dedup_key)
+            fixed_items.append(
+                {
+                    "product": product or "Unknown product",
+                    "component": pkg,
+                    "advisory": advisory or "N/A",
+                    "advisory_url": advisory_to_url(advisory),
+                    "release_date": (rel.get("release_date") or "")[:10],
+                }
+            )
+
+    unfixed_items = []
+    seen_unfixed = set()
+    for state in detail.get("package_state") or []:
+        product = state.get("product_name", "")
+        pkg = state.get("package_name", "")
+        if pkg and matches_target_component(pkg):
+            fix_state = state.get("fix_state", "Unknown")
+            dedup_key = (pkg, fix_state)
+            if dedup_key in seen_unfixed:
+                continue
+            seen_unfixed.add(dedup_key)
+            unfixed_items.append(
+                {
+                    "product": product or "Unknown product",
+                    "component": pkg,
+                    "fix_state": fix_state,
+                }
+            )
+
+    matched = bool(fixed_items or unfixed_items)
+
+    return {
+        "cve_id": cve_id,
+        "severity": severity,
+        "score": score,
+        "public_date": pub_date,
+        "summary": bz_desc,
+        "cve_url": f"https://access.redhat.com/security/cve/{cve_id}",
+        "matched_target": matched,
+        "fixes_available": len(fixed_items) > 0,
+        "fixed": fixed_items,
+        "unfixed": unfixed_items,
+        "last_checked": datetime.datetime.now(datetime.timezone.utc).isoformat(),
     }
 
-    with open(cache_path, "w", encoding="utf-8") as f:
-        json.dump(payload, f)
 
-    print(f"Saved cache to '{cache_path}'.\n")
+def load_state(state_file: str) -> dict[str, dict]:
+    if not os.path.exists(state_file):
+        return {}
+    try:
+        with open(state_file, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, dict) else {}
+    except Exception as e:
+        print(f"[!] Warning: could not read '{state_file}': {e}. Starting fresh.")
+        return {}
 
 
-def load_cache(cache_path: str) -> dict:
-    """Read and return the cached JSON payload from disk."""
-    with open(cache_path, "r", encoding="utf-8") as f:
-        return json.load(f)
+def save_state(state_file: str, state: dict[str, dict]) -> None:
+    with open(state_file, "w", encoding="utf-8") as f:
+        json.dump(state, f, indent=2, sort_keys=True)
 
 
-def print_table(rows: list[list[str]], headers: list[str]) -> None:
-    """Pretty-print an aligned ASCII table, accounting for invisible link sequences."""
-    if not rows:
-        return
-    all_rows = [headers] + rows
-    col_widths = [
-        max(visible_len(str(row[i])) for row in all_rows)
-        for i in range(len(headers))
+def diff_fixes(old: dict, new: dict) -> list[dict]:
+    """Return structured list of any newly available fixes or state changes."""
+    changes = []
+    cve_id = new["cve_id"]
+    cve_url = new["cve_url"]
+
+    old_fixed_keys = {
+        (i["component"], i["advisory"]) for i in old.get("fixed", [])
+    }
+    for item in new.get("fixed", []):
+        key = (item["component"], item["advisory"])
+        if key not in old_fixed_keys:
+            changes.append(
+                {
+                    "cve_id": cve_id,
+                    "cve_url": cve_url,
+                    "component": item["component"],
+                    "change": "New Fix Available",
+                    "advisory": item["advisory"],
+                    "advisory_url": item["advisory_url"],
+                }
+            )
+
+    old_unfixed = {
+        i["component"]: i["fix_state"] for i in old.get("unfixed", [])
+    }
+    for item in new.get("unfixed", []):
+        prev_state = old_unfixed.get(item["component"])
+        if prev_state and prev_state != item["fix_state"]:
+            changes.append(
+                {
+                    "cve_id": cve_id,
+                    "cve_url": cve_url,
+                    "component": item["component"],
+                    "change": f"{prev_state} -> {item['fix_state']}",
+                    "advisory": "",
+                    "advisory_url": "",
+                }
+            )
+
+    return changes
+
+
+def check_existing_cves(state: dict[str, dict]) -> list[dict]:
+    """Re-check previously tracked CVEs for newly released fixes or state changes."""
+    if not state:
+        return []
+
+    print(f"Step 1: Re-checking {len(state)} previously tracked CVE(s) for updates...")
+    all_changes = []
+
+    for cve_id in sorted(state.keys()):
+        old_snap = state[cve_id]
+        try:
+            detail = fetch_json(API_DETAIL.format(cve_id=cve_id))
+        except Exception as e:
+            print(f"  [!] Could not refresh {cve_id}: {e}")
+            continue
+
+        new_snap = extract_cve_snapshot(detail)
+        changes = diff_fixes(old_snap, new_snap)
+        state[cve_id] = new_snap
+        all_changes.extend(changes)
+
+    print(f"  -> {len(all_changes)} update(s) detected on tracked CVEs.\n")
+    return all_changes
+
+
+def discover_recent_cves(state: dict[str, dict], days: int = 90) -> list[dict]:
+    """
+    Search the CVE list endpoint for the last `days` days, filtering to:
+      - severity == 'critical' OR (severity == 'important' AND cvss score > 9.0)
+      - AND impacting at least one target component/package
+    """
+    now = datetime.datetime.now(datetime.timezone.utc)
+    cutoff = now - datetime.timedelta(days=days)
+    after_date = (cutoff - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+
+    print(f"Step 2: Searching CVEs published in the last {days} days (since {after_date})...")
+
+    candidates = []
+    page = 1
+    per_page = 1000
+
+    while True:
+        params = urllib.parse.urlencode(
+            {"after": after_date, "per_page": per_page, "page": page}
+        )
+        url = f"{API_LIST}?{params}"
+        try:
+            batch = fetch_json(url)
+        except urllib.error.HTTPError as e:
+            print(f"Error fetching CVE list (HTTP {e.code}): {url}")
+            break
+        except Exception as e:
+            print(f"Error fetching CVE list: {e}")
+            break
+
+        if not isinstance(batch, list) or not batch:
+            break
+
+        for item in batch:
+            cve_id = item.get("CVE")
+            if not cve_id or cve_id in state:
+                continue
+
+            pub_dt = parse_iso_utc(item.get("public_date"))
+            if pub_dt is None or pub_dt < cutoff:
+                continue
+
+            severity = str(item.get("severity", "")).strip().lower()
+            score = get_cvss_score(item)
+
+            is_critical = severity == "critical"
+            is_high_important = (
+                severity == "important" and score is not None and score > 9.0
+            )
+            if not (is_critical or is_high_important):
+                continue
+
+            candidates.append(item)
+
+        if len(batch) < per_page:
+            break
+        page += 1
+
+    print(
+        f"  -> Found {len(candidates)} new Critical / Important (>9.0) candidate(s). "
+        "Checking components & fix status..."
+    )
+
+    newly_matched = []
+    for item in candidates:
+        cve_id = item.get("CVE")
+        try:
+            detail = fetch_json(API_DETAIL.format(cve_id=cve_id))
+        except Exception as e:
+            print(f"  [!] Could not fetch detail for {cve_id}: {e}")
+            continue
+
+        snap = extract_cve_snapshot(detail, fallback_summary=item)
+        if snap["matched_target"]:
+            state[cve_id] = snap
+            newly_matched.append(snap)
+
+    print(f"  -> {len(newly_matched)} new CVE(s) matched target components.\n")
+    return newly_matched
+
+
+def generate_markdown_report(
+    state: dict[str, dict],
+    updates: list[dict],
+    report_file: str,
+    days: int,
+) -> None:
+    """Write the grouped Markdown CVE report sorted by published date (newest first)."""
+    now_str = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    total_cves = len(state)
+    new_fix_count = sum(1 for u in updates if u["change"] == "New Fix Available")
+    pending_cves = sum(1 for s in state.values() if s.get("unfixed"))
+
+    lines = [
+        "# CVE Report",
+        "",
+        f"> **Last Updated:** {now_str}  ",
+        f"> **Scope:** Last {days} days · All `Critical` + `Important` (CVSS > 9.0)  ",
+        f"> **Tracked:** {total_cves} CVEs · **New fixes since last run:** {new_fix_count} · **CVEs with pending fixes:** {pending_cves}",
+        "",
     ]
-    sep = "-+-".join("-" * w for w in col_widths)
 
-    def format_row(row: list[str]) -> str:
-        cells = []
-        for i, cell in enumerate(row):
-            s = str(cell)
-            pad = col_widths[i] - visible_len(s)
-            cells.append(s + (" " * pad))
-        return " | ".join(cells)
+    if updates:
+        lines.extend(
+            [
+                "## Updates Since Last Run",
+                "",
+                "| CVE | Component | Change | Advisory |",
+                "| :--- | :--- | :--- | :--- |",
+            ]
+        )
+        for u in updates:
+            cve_link = md_link(u["cve_id"], u["cve_url"])
+            comp = f"`{md_escape(u['component'])}`"
+            change = f"**{md_escape(u['change'])}**"
+            if u.get("advisory") and u["advisory"] != "N/A" and u.get("advisory_url"):
+                adv = md_link(u["advisory"], u["advisory_url"])
+            else:
+                adv = "—"
+            lines.append(f"| {cve_link} | {comp} | {change} | {adv} |")
+        lines.extend(["", "---", ""])
 
-    print(format_row(headers))
-    print(sep)
-    for row in rows:
-        print(format_row(row))
+    lines.extend(
+        [
+            "## All Tracked CVEs",
+            "",
+            "| CVE | Severity | CVSS | Published | Summary | Affected Component | Fix State | Advisory |",
+            "| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |",
+        ]
+    )
 
-
-def generate_markdown_report(data: dict, output_path: str) -> None:
-    """Generate the Markdown report with exact whitespace and indentation."""
-    releases = data.get("releases", {})
-    errata = data.get("errata", {})
-    lifecycle_phases = data.get("lifecycle_phases", {})
-    channels = data.get("channels", CHANNELS)
-
-    sorted_minors = sorted(
-        releases.keys(),
-        key=lambda v: tuple(int(p) for p in v.split(".") if p.isdigit()),
+    # Sort by published date descending (newest first), then CVE ID descending
+    sorted_cves = sorted(
+        state.values(),
+        key=lambda s: ((s.get("public_date") or "")[:10], s.get("cve_id") or ""),
         reverse=True,
     )
 
-    entries = []
-    for minor in sorted_minors:
-        ch_map = releases[minor]
-        # Prefer stable channel; otherwise fall back to first valid version
-        best_ver = ch_map.get("stable", "N/A")
-        if not re.match(r"^\d+\.\d+\.\d+", best_ver):
-            best_ver = "N/A"
-            for ch in channels:
-                cand = ch_map.get(ch, "N/A")
-                if re.match(r"^\d+\.\d+\.\d+", cand):
-                    best_ver = cand
-                    break
+    for snap in sorted_cves:
+        cve_link = md_link(snap["cve_id"], snap["cve_url"])
+        severity = snap.get("severity", "unknown").capitalize()
+        score_str = f"{snap['score']:.1f}" if snap.get("score") is not None else "N/A"
+        pub_date = (snap.get("public_date") or "N/A")[:10]
+        summary = md_escape(snap.get("summary") or "—")
 
-        if best_ver == "N/A":
-            continue
+        comp_cells = []
+        state_cells = []
+        adv_cells = []
 
-        err_info = errata.get(best_ver, {"url": "N/A", "release_date": "Unknown Date"})
-        errata_url = err_info.get("url", "N/A")
-        release_date = err_info.get("release_date", "Unknown Date")
-        phase = get_maintenance_phase(minor, lifecycle_phases)
+        for item in snap.get("fixed", []):
+            comp_cells.append(f"`{md_escape(item['component'])}`")
+            state_cells.append("Fixed")
+            if item.get("advisory") and item["advisory"] != "N/A":
+                adv_cells.append(md_link(item["advisory"], item["advisory_url"]))
+            else:
+                adv_cells.append("—")
 
-        block = [f"  - **OCP {minor} ({phase})**"]
-        if errata_url and errata_url != "N/A":
-            block.append(
-                f"    - OCP {best_ver} released on {release_date} [Release Notes]({errata_url})"
-            )
-        else:
-            block.append(f"    - OCP {best_ver} released on {release_date}")
-        entries.append("\n".join(block))
+        for item in snap.get("unfixed", []):
+            comp_cells.append(f"`{md_escape(item['component'])}`")
+            state_cells.append(md_escape(item.get("fix_state") or "Unknown"))
+            adv_cells.append("—")
 
-    lines = [REPORT_HEADER]
-    for idx, entry in enumerate(entries):
-        lines.append(entry)
-        # Keep the first entry tight against the second; blank line after each subsequent entry
-        if idx > 0 and idx < len(entries) - 1:
-            lines.append("")
+        comp_col = "<br>".join(comp_cells) if comp_cells else "—"
+        state_col = "<br>".join(state_cells) if state_cells else "—"
+        adv_col = "<br>".join(adv_cells) if adv_cells else "—"
 
-    content = "\n".join(lines) + "\n\n" + REPORT_FOOTER
+        lines.append(
+            f"| {cve_link} | {severity} | {score_str} | {pub_date} | {summary} "
+            f"| {comp_col} | {state_col} | {adv_col} |"
+        )
 
-    with open(output_path, "w", encoding="utf-8") as f:
+    content = "\n".join(lines) + "\n"
+    with open(report_file, "w", encoding="utf-8") as f:
         f.write(content)
 
-    print(f"\nMarkdown report generated: {output_path}")
+    print(f"Markdown report generated: {report_file}")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Query Red Hat public APIs for the latest OCP release versions (with 24h cache)."
+        description=(
+            "Track Critical / Important (>9.0) CVEs over the last 3 months "
+            "filtered strictly by target components."
+        )
     )
     parser.add_argument(
-        "--cache-file",
-        default=CACHE_FILE,
-        help=f"Path to the machine-readable cache file (default: {CACHE_FILE}).",
+        "--days",
+        type=int,
+        default=90,
+        help="Lookback window in days (default: 90).",
     )
     parser.add_argument(
-        "--refresh",
-        action="store_true",
-        help="Force refreshing the cache file from Red Hat APIs.",
+        "--state-file",
+        default=DEFAULT_STATE_FILE,
+        help=f"JSON file used to persist tracked CVEs (default: {DEFAULT_STATE_FILE}).",
     )
     parser.add_argument(
         "--report-file",
-        default="ocp-latest.md",
-        help="Output path for the generated Markdown report (default: ocp-latest.md).",
+        default=DEFAULT_REPORT_FILE,
+        help=f"Output Markdown report file (default: {DEFAULT_REPORT_FILE}).",
     )
     args = parser.parse_args()
 
-    minors = [v.strip() for v in MINOR_VERSIONS.split(",") if v.strip()]
+    state = load_state(args.state_file)
 
-    # Fetch only if cache is missing, older than 24 hours, or --refresh is passed
-    if args.refresh or not is_cache_valid(args.cache_file):
-        fetch_and_write_cache(args.cache_file, minors, CHANNELS, ARCH)
-    else:
-        print(f"Using cached data from '{args.cache_file}' (less than 24 hours old).\n")
+    # 1. Re-check previously tracked CVEs for new fixes first
+    updates = check_existing_cves(state)
 
-    # Rest of the script reads exclusively from the written cache file
-    data = load_cache(args.cache_file)
-    channels = data.get("channels", CHANNELS)
-    releases = data.get("releases", {})
-    errata = data.get("errata", {})
+    # 2. Search for newly published CVEs in the last 3 months
+    discover_recent_cves(state, days=args.days)
 
-    headers = ["OCP"] + [ch.capitalize() for ch in channels]
-    rows = []
-    for minor in data.get("minors", sorted(releases.keys())):
-        ch_map = releases.get(minor, {})
-        row = [minor]
-        for ch in channels:
-            ver = ch_map.get(ch, "N/A")
-            url = errata.get(ver, {}).get("url", "N/A")
-            row.append(make_link(ver, url))
-        rows.append(row)
+    # 3. Save updated state back to disk
+    save_state(args.state_file, state)
+    print(f"Saved {len(state)} total tracked CVE(s) to '{args.state_file}'.")
 
-    print_table(rows, headers)
-
-    if errata:
-        print("\nErrata:")
-        errata_rows = [
-            [ver, errata[ver].get("url", "N/A"), errata[ver].get("release_date", "Unknown Date")]
-            for ver in sorted(errata.keys(), key=semver_key)
-        ]
-        print_table(errata_rows, ["Version", "Errata", "Released"])
-
-    generate_markdown_report(data, args.report_file)
+    # 4. Write the grouped Markdown report
+    generate_markdown_report(state, updates, args.report_file, days=args.days)
 
 
 if __name__ == "__main__":
