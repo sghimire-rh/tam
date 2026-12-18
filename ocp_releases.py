@@ -38,6 +38,20 @@ Information on Lifecycle can be found: [Red Hat OpenShift Container Platform Lif
 - New changes and updates for ARO can be found [here](https://learn.microsoft.com/en-us/azure/openshift/azure-redhat-openshift-release-notes)
 """
 
+OSC8_RE = re.compile(r"\033]8;[^;]*;[^\033]*\033\\")
+
+
+def make_link(text: str, url: str) -> str:
+    """Wrap text in an OSC 8 clickable terminal hyperlink."""
+    if not url or url == "N/A":
+        return text
+    return f"\033]8;;{url}\033\\{text}\033]8;;\033\\"
+
+
+def visible_len(text: str) -> int:
+    """Return string length excluding invisible OSC 8 escape sequences."""
+    return len(OSC8_RE.sub("", text))
+
 
 def semver_key(version: str):
     """Parse a version string (e.g. '4.22.25', '4.21.0-rc.1') into a sortable tuple."""
@@ -78,7 +92,7 @@ def fetch_lifecycle_phases() -> dict[str, list[dict[str, str]]]:
         LIFECYCLE_API,
         headers={
             "Accept": "application/json",
-            "User-Agent": "ocp-release-checker/2.1",
+            "User-Agent": "ocp-release-checker/2.2",
         },
     )
     lifecycle_map: dict[str, list[dict[str, str]]] = {}
@@ -141,7 +155,7 @@ def get_errata_release_date(errata_url: str) -> str:
     req = urllib.request.Request(
         errata_url,
         headers={
-            "User-Agent": "Mozilla/5.0 (compatible; ocp-release-checker/2.1)",
+            "User-Agent": "Mozilla/5.0 (compatible; ocp-release-checker/2.2)",
             "Accept": "text/html",
         },
     )
@@ -163,7 +177,7 @@ def get_errata_release_date(errata_url: str) -> str:
         api_url = f"https://access.redhat.com/hydra/rest/securitydata/cvrf/{advisory_id}.json"
         req = urllib.request.Request(
             api_url,
-            headers={"User-Agent": "ocp-release-checker/2.1"},
+            headers={"User-Agent": "ocp-release-checker/2.2"},
         )
         try:
             with urllib.request.urlopen(req, timeout=10) as resp:
@@ -191,7 +205,7 @@ def get_latest_release(channel: str, minor: str, arch: str = "amd64") -> tuple[s
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "ocp-release-checker/2.1",
+            "User-Agent": "ocp-release-checker/2.2",
         },
     )
 
@@ -274,20 +288,28 @@ def load_cache(cache_path: str) -> dict:
 
 
 def print_table(rows: list[list[str]], headers: list[str]) -> None:
-    """Pretty-print an aligned ASCII table."""
+    """Pretty-print an aligned ASCII table, accounting for invisible link sequences."""
     if not rows:
         return
+    all_rows = [headers] + rows
     col_widths = [
-        max(len(str(row[i])) for row in ([headers] + rows))
+        max(visible_len(str(row[i])) for row in all_rows)
         for i in range(len(headers))
     ]
-    fmt = " | ".join(f"{{:<{w}}}" for w in col_widths)
     sep = "-+-".join("-" * w for w in col_widths)
 
-    print(fmt.format(*headers))
+    def format_row(row: list[str]) -> str:
+        cells = []
+        for i, cell in enumerate(row):
+            s = str(cell)
+            pad = col_widths[i] - visible_len(s)
+            cells.append(s + (" " * pad))
+        return " | ".join(cells)
+
+    print(format_row(headers))
     print(sep)
     for row in rows:
-        print(fmt.format(*row))
+        print(format_row(row))
 
 
 def generate_markdown_report(data: dict, output_path: str) -> None:
@@ -387,7 +409,12 @@ def main() -> None:
     rows = []
     for minor in data.get("minors", sorted(releases.keys())):
         ch_map = releases.get(minor, {})
-        rows.append([minor] + [ch_map.get(ch, "N/A") for ch in channels])
+        row = [minor]
+        for ch in channels:
+            ver = ch_map.get(ch, "N/A")
+            url = errata.get(ver, {}).get("url", "N/A")
+            row.append(make_link(ver, url))
+        rows.append(row)
 
     print_table(rows, headers)
 
