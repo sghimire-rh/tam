@@ -1,4 +1,4 @@
-name: Daily Red Hat CVE Check
+name: Daily CVE Check
 
 on:
   schedule:
