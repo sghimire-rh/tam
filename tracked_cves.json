@@ -61,7 +61,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:33.313016+00:00",
+    "last_checked": "2026-12-25T15:37:03.804503+00:00",
     "matched_target": true,
     "public_date": "2026-09-28T20:26:13Z",
     "score": 9.1,
@@ -115,7 +115,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-110264",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:33.450471+00:00",
+    "last_checked": "2026-12-25T15:37:03.913552+00:00",
     "matched_target": true,
     "public_date": "2026-10-22T00:33:48Z",
     "score": null,
@@ -198,7 +198,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:33.576121+00:00",
+    "last_checked": "2026-12-25T15:37:04.056043+00:00",
     "matched_target": true,
     "public_date": "2026-11-11T14:00:00Z",
     "score": 9.9,
@@ -310,7 +310,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:33.722349+00:00",
+    "last_checked": "2026-12-25T15:37:04.214719+00:00",
     "matched_target": true,
     "public_date": "2026-11-18T15:23:28Z",
     "score": 8.1,
@@ -329,7 +329,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-113708",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:33.823716+00:00",
+    "last_checked": "2026-12-25T15:37:04.279549+00:00",
     "matched_target": true,
     "public_date": "2026-10-07T16:00:00Z",
     "score": 9.9,
@@ -373,7 +373,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-113709",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:33.956082+00:00",
+    "last_checked": "2026-12-25T15:37:04.346728+00:00",
     "matched_target": true,
     "public_date": "2026-10-07T16:00:00Z",
     "score": 9.9,
@@ -873,7 +873,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:34.514034+00:00",
+    "last_checked": "2026-12-25T15:37:04.429245+00:00",
     "matched_target": true,
     "public_date": "2026-10-20T13:00:00Z",
     "score": 6.8,
@@ -914,7 +914,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:34.618820+00:00",
+    "last_checked": "2026-12-25T15:37:04.498606+00:00",
     "matched_target": true,
     "public_date": "2026-11-17T21:00:00Z",
     "score": 9.8,
@@ -998,7 +998,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:34.823320+00:00",
+    "last_checked": "2026-12-25T15:37:04.640397+00:00",
     "matched_target": true,
     "public_date": "2026-11-05T00:00:00Z",
     "score": 9.1,
@@ -1046,7 +1046,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:34.913897+00:00",
+    "last_checked": "2026-12-25T15:37:04.823338+00:00",
     "matched_target": true,
     "public_date": "2026-11-11T12:52:00Z",
     "score": 9.8,
@@ -1059,7 +1059,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-119990",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:34.971809+00:00",
+    "last_checked": "2026-12-25T15:37:05.023792+00:00",
     "matched_target": true,
     "public_date": "2026-11-10T18:21:39Z",
     "score": 9.8,
@@ -1140,7 +1140,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.041799+00:00",
+    "last_checked": "2026-12-25T15:37:05.116468+00:00",
     "matched_target": true,
     "public_date": "2026-11-18T15:23:29Z",
     "score": 8.1,
@@ -1169,7 +1169,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-121840",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:35.086274+00:00",
+    "last_checked": "2026-12-25T15:37:05.196871+00:00",
     "matched_target": true,
     "public_date": "2026-12-11T14:00:00Z",
     "score": 9.1,
@@ -1253,7 +1253,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.138343+00:00",
+    "last_checked": "2026-12-25T15:37:05.387739+00:00",
     "matched_target": true,
     "public_date": "2026-12-11T14:00:00Z",
     "score": 9.1,
@@ -1421,7 +1421,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.240071+00:00",
+    "last_checked": "2026-12-25T15:37:05.476059+00:00",
     "matched_target": true,
     "public_date": "2026-11-18T15:23:29Z",
     "score": 8.1,
@@ -1440,7 +1440,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-123158",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:35.531027+00:00",
+    "last_checked": "2026-12-25T15:37:05.638965+00:00",
     "matched_target": true,
     "public_date": "2026-11-05T15:46:26Z",
     "score": 9.8,
@@ -1563,7 +1563,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.637967+00:00",
+    "last_checked": "2026-12-25T15:37:05.728777+00:00",
     "matched_target": true,
     "public_date": "2026-11-18T15:23:27Z",
     "score": 8.1,
@@ -1646,7 +1646,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.865832+00:00",
+    "last_checked": "2026-12-25T15:37:05.889509+00:00",
     "matched_target": true,
     "public_date": "2026-11-11T14:00:00Z",
     "score": 9.8,
@@ -1730,7 +1730,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.941297+00:00",
+    "last_checked": "2026-12-25T15:37:05.924003+00:00",
     "matched_target": true,
     "public_date": "2026-12-08T16:00:00Z",
     "score": 9.9,
@@ -1877,7 +1877,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:35.990037+00:00",
+    "last_checked": "2026-12-25T15:37:06.032689+00:00",
     "matched_target": true,
     "public_date": "2026-12-15T14:30:00Z",
     "score": 9.6,
@@ -1912,7 +1912,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:36.101825+00:00",
+    "last_checked": "2026-12-25T15:37:06.199453+00:00",
     "matched_target": true,
     "public_date": "2026-12-11T09:00:00Z",
     "score": 9.9,
@@ -1925,7 +1925,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-129483",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:36.697963+00:00",
+    "last_checked": "2026-12-25T15:37:06.328339+00:00",
     "matched_target": true,
     "public_date": "2026-11-15T13:47:23Z",
     "score": 9.1,
@@ -1990,7 +1990,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:36.936423+00:00",
+    "last_checked": "2026-12-25T15:37:06.441087+00:00",
     "matched_target": true,
     "public_date": "2026-11-19T06:34:26Z",
     "score": 9.8,
@@ -2123,7 +2123,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:37.045100+00:00",
+    "last_checked": "2026-12-25T15:37:06.498592+00:00",
     "matched_target": true,
     "public_date": "2026-12-08T08:00:00Z",
     "score": 9.9,
@@ -2136,7 +2136,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-133557",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:37.112282+00:00",
+    "last_checked": "2026-12-25T15:37:06.569843+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T12:00:00Z",
     "score": 9.8,
@@ -2165,7 +2165,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-133569",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:37.172460+00:00",
+    "last_checked": "2026-12-25T15:37:06.647302+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T12:00:00Z",
     "score": 9.8,
@@ -2216,7 +2216,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:37.209534+00:00",
+    "last_checked": "2026-12-25T15:37:06.715296+00:00",
     "matched_target": true,
     "public_date": "2026-12-08T17:06:00Z",
     "score": 9.8,
@@ -2293,7 +2293,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:37.267821+00:00",
+    "last_checked": "2026-12-25T15:37:06.835696+00:00",
     "matched_target": true,
     "public_date": "2026-11-30T13:31:46Z",
     "score": 9.8,
@@ -2353,7 +2353,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:37.378465+00:00",
+    "last_checked": "2026-12-25T15:37:06.869513+00:00",
     "matched_target": true,
     "public_date": "2026-11-30T13:33:18Z",
     "score": 9.1,
@@ -2448,7 +2448,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:37.507161+00:00",
+    "last_checked": "2026-12-25T15:37:06.960892+00:00",
     "matched_target": true,
     "public_date": "2026-11-30T00:00:00Z",
     "score": 9.9,
@@ -2548,7 +2548,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:37.615369+00:00",
+    "last_checked": "2026-12-25T15:37:07.033602+00:00",
     "matched_target": true,
     "public_date": "2026-12-08T16:00:00Z",
     "score": 9.9,
@@ -2597,7 +2597,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-141380",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:37.732683+00:00",
+    "last_checked": "2026-12-25T15:37:07.147186+00:00",
     "matched_target": true,
     "public_date": "2026-12-01T23:59:00Z",
     "score": 9.8,
@@ -2621,7 +2621,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-143060",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:37.948723+00:00",
+    "last_checked": "2026-12-25T15:37:07.254465+00:00",
     "matched_target": true,
     "public_date": "2026-12-03T09:18:38Z",
     "score": 9.1,
@@ -2714,7 +2714,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:38.076242+00:00",
+    "last_checked": "2026-12-25T15:37:07.321692+00:00",
     "matched_target": true,
     "public_date": "2026-10-20T11:30:00Z",
     "score": 6.8,
@@ -2808,7 +2808,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-146213",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:38.166421+00:00",
+    "last_checked": "2026-12-25T15:37:07.488359+00:00",
     "matched_target": true,
     "public_date": "2026-12-16T16:03:39Z",
     "score": 9.8,
@@ -2837,7 +2837,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-147429",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:38.515030+00:00",
+    "last_checked": "2026-12-25T15:37:07.568542+00:00",
     "matched_target": true,
     "public_date": "2026-12-08T12:00:00Z",
     "score": 9.1,
@@ -2911,7 +2911,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-150496",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:38.959049+00:00",
+    "last_checked": "2026-12-25T15:37:07.634932+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T16:16:00Z",
     "score": 9.9,
@@ -2935,7 +2935,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-151973",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:39.618100+00:00",
+    "last_checked": "2026-12-25T15:37:07.729213+00:00",
     "matched_target": true,
     "public_date": "2026-12-14T22:23:42Z",
     "score": 9.8,
@@ -2967,7 +2967,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:40.152164+00:00",
+    "last_checked": "2026-12-25T15:37:07.809556+00:00",
     "matched_target": true,
     "public_date": "2026-12-14T15:30:09Z",
     "score": 9.9,
@@ -2988,7 +2988,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:41.098481+00:00",
+    "last_checked": "2026-12-25T15:37:07.901114+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T16:16:00Z",
     "score": 9.9,
@@ -3030,7 +3030,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:41.286316+00:00",
+    "last_checked": "2026-12-25T15:37:08.029932+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T16:16:00Z",
     "score": 9.9,
@@ -3047,9 +3047,199 @@
   "CVE-2026-154890": {
     "cve_id": "CVE-2026-154890",
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-154890",
-    "fixed": [],
-    "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:41.392374+00:00",
+    "fixed": [
+      {
+        "advisory": "RHSA-2026:122859",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122859",
+        "component": "odf4/mcg-rhel9-operator:1797886191",
+        "product": "Red Hat Openshift Data Foundation 4.18",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122859",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122859",
+        "component": "odf4/odf-csi-addons-rhel9-operator:1797886581",
+        "product": "Red Hat Openshift Data Foundation 4.18",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122859",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122859",
+        "component": "odf4/odr-rhel9-operator:1797887028",
+        "product": "Red Hat Openshift Data Foundation 4.18",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122859",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122859",
+        "component": "odf4/rook-ceph-rhel9-operator:1797887352",
+        "product": "Red Hat Openshift Data Foundation 4.18",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122863",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122863",
+        "component": "odf4/mcg-rhel9-operator:1797840995",
+        "product": "Red Hat Openshift Data Foundation 4.19",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122863",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122863",
+        "component": "odf4/odf-csi-addons-rhel9-operator:1797841554",
+        "product": "Red Hat Openshift Data Foundation 4.19",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122863",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122863",
+        "component": "odf4/odr-rhel9-operator:1797841870",
+        "product": "Red Hat Openshift Data Foundation 4.19",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122863",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122863",
+        "component": "odf4/rook-ceph-rhel9-operator:1797849524",
+        "product": "Red Hat Openshift Data Foundation 4.19",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122858",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122858",
+        "component": "odf4/mcg-rhel9-operator:1797872257",
+        "product": "Red Hat Openshift Data Foundation 4.20",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122858",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122858",
+        "component": "odf4/odf-csi-addons-rhel9-operator:1797872628",
+        "product": "Red Hat Openshift Data Foundation 4.20",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122858",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122858",
+        "component": "odf4/odf-external-snapshotter-rhel9-operator:1797872662",
+        "product": "Red Hat Openshift Data Foundation 4.20",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122858",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122858",
+        "component": "odf4/odr-rhel9-operator:1797873164",
+        "product": "Red Hat Openshift Data Foundation 4.20",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122858",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122858",
+        "component": "odf4/rook-ceph-rhel9-operator:1797873429",
+        "product": "Red Hat Openshift Data Foundation 4.20",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122857",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122857",
+        "component": "odf4/mcg-rhel9-operator:1797886206",
+        "product": "Red Hat Openshift Data Foundation 4.21",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122857",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122857",
+        "component": "odf4/odf-csi-addons-rhel9-operator:1797886613",
+        "product": "Red Hat Openshift Data Foundation 4.21",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122857",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122857",
+        "component": "odf4/odf-external-snapshotter-rhel9-operator:1797886617",
+        "product": "Red Hat Openshift Data Foundation 4.21",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122857",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122857",
+        "component": "odf4/odf-multicluster-rhel9-operator:1797886879",
+        "product": "Red Hat Openshift Data Foundation 4.21",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122857",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122857",
+        "component": "odf4/odr-rhel9-operator:1797887118",
+        "product": "Red Hat Openshift Data Foundation 4.21",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122857",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122857",
+        "component": "odf4/rook-ceph-rhel9-operator:1797887431",
+        "product": "Red Hat Openshift Data Foundation 4.21",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122850",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122850",
+        "component": "odf4/mcg-rhel9-operator:1797851507",
+        "product": "Red Hat Openshift Data Foundation 4.22",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122850",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122850",
+        "component": "odf4/odf-csi-addons-rhel9-operator:1797851696",
+        "product": "Red Hat Openshift Data Foundation 4.22",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122850",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122850",
+        "component": "odf4/odf-external-snapshotter-rhel9-operator:1797849664",
+        "product": "Red Hat Openshift Data Foundation 4.22",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122850",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122850",
+        "component": "odf4/odf-multicluster-rhel9-operator:1797849890",
+        "product": "Red Hat Openshift Data Foundation 4.22",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122850",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122850",
+        "component": "odf4/odr-rhel9-operator:1797850132",
+        "product": "Red Hat Openshift Data Foundation 4.22",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122850",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122850",
+        "component": "odf4/rook-ceph-rhel9-operator:1797851081",
+        "product": "Red Hat Openshift Data Foundation 4.22",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122814",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122814",
+        "component": "odf5/mcg-rhel9-operator:1797859607",
+        "product": "Red Hat Openshift Data Foundation 5.0",
+        "release_date": "2026-12-24"
+      },
+      {
+        "advisory": "RHSA-2026:122814",
+        "advisory_url": "https://access.redhat.com/errata/RHSA-2026:122814",
+        "component": "odf5/rook-ceph-rhel9-operator:1797862180",
+        "product": "Red Hat Openshift Data Foundation 5.0",
+        "release_date": "2026-12-24"
+      }
+    ],
+    "fixes_available": true,
+    "last_checked": "2026-12-25T15:37:08.133452+00:00",
     "matched_target": true,
     "public_date": "2026-12-17T07:02:22Z",
     "score": 9.9,
@@ -3059,11 +3249,6 @@
       {
         "component": "odf4/devicefinder-rhel9",
         "fix_state": "Not affected",
-        "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
-        "component": "odf4/mcg-rhel9-operator",
-        "fix_state": "Affected",
         "product": "Red Hat Openshift Data Foundation 4"
       },
       {
@@ -3082,28 +3267,8 @@
         "product": "Red Hat Openshift Data Foundation 4"
       },
       {
-        "component": "odf4/odf-csi-addons-rhel9-operator",
-        "fix_state": "Affected",
-        "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
-        "component": "odf4/odf-external-snapshotter-rhel9-operator",
-        "fix_state": "Affected",
-        "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
-        "component": "odf4/odf-multicluster-rhel9-operator",
-        "fix_state": "Affected",
-        "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
         "component": "odf4/odf-rhel9-operator",
         "fix_state": "Not affected",
-        "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
-        "component": "odf4/odr-rhel9-operator",
-        "fix_state": "Affected",
         "product": "Red Hat Openshift Data Foundation 4"
       },
       {
@@ -3120,21 +3285,6 @@
         "component": "odf4/ramen-dr-cluster-rhel9-operator",
         "fix_state": "Affected",
         "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
-        "component": "odf4/rook-ceph-rhel9-operator",
-        "fix_state": "Affected",
-        "product": "Red Hat Openshift Data Foundation 4"
-      },
-      {
-        "component": "odf5/mcg-rhel9-operator",
-        "fix_state": "Affected",
-        "product": "Red Hat Openshift Data Foundation 5"
-      },
-      {
-        "component": "odf5/rook-ceph-rhel9-operator",
-        "fix_state": "Affected",
-        "product": "Red Hat Openshift Data Foundation 5"
       }
     ]
   },
@@ -3158,7 +3308,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:41.953312+00:00",
+    "last_checked": "2026-12-25T15:37:08.249341+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T16:16:00Z",
     "score": 9.9,
@@ -3235,7 +3385,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:42.113040+00:00",
+    "last_checked": "2026-12-25T15:37:08.391817+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T16:16:00Z",
     "score": 9.9,
@@ -3248,7 +3398,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-158191",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:58.708106+00:00",
+    "last_checked": "2026-12-25T15:37:08.486840+00:00",
     "matched_target": true,
     "public_date": "2026-12-09T16:16:00Z",
     "score": 9.9,
@@ -3267,7 +3417,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-71885",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:42.391932+00:00",
+    "last_checked": "2026-12-25T15:37:08.563728+00:00",
     "matched_target": true,
     "public_date": "2026-10-03T08:51:53Z",
     "score": null,
@@ -3356,7 +3506,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:42.480990+00:00",
+    "last_checked": "2026-12-25T15:37:08.598798+00:00",
     "matched_target": true,
     "public_date": "2026-12-08T07:38:32Z",
     "score": 9.8,
@@ -3369,7 +3519,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-89078",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:42.698856+00:00",
+    "last_checked": "2026-12-25T15:37:08.680245+00:00",
     "matched_target": true,
     "public_date": "2026-09-23T23:05:20Z",
     "score": 9.8,
@@ -3388,7 +3538,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-93577",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:42.974794+00:00",
+    "last_checked": "2026-12-25T15:37:08.840043+00:00",
     "matched_target": true,
     "public_date": "2026-09-23T23:04:45Z",
     "score": 9.8,
@@ -3407,7 +3557,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-97229",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:43.050789+00:00",
+    "last_checked": "2026-12-25T15:37:08.891394+00:00",
     "matched_target": true,
     "public_date": "2026-10-13T01:05:46Z",
     "score": 9.8,
@@ -3426,7 +3576,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-97631",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:43.194892+00:00",
+    "last_checked": "2026-12-25T15:37:08.959375+00:00",
     "matched_target": true,
     "public_date": "2026-10-22T16:32:27Z",
     "score": 8.8,
@@ -3542,7 +3692,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:43.339226+00:00",
+    "last_checked": "2026-12-25T15:37:09.071564+00:00",
     "matched_target": true,
     "public_date": "2026-10-15T00:00:00Z",
     "score": 9.8,
@@ -3555,7 +3705,7 @@
     "cve_url": "https://access.redhat.com/security/cve/CVE-2026-99083",
     "fixed": [],
     "fixes_available": false,
-    "last_checked": "2026-12-24T15:36:43.575565+00:00",
+    "last_checked": "2026-12-25T15:37:09.211147+00:00",
     "matched_target": true,
     "public_date": "2026-10-23T00:00:00Z",
     "score": 9.8,
@@ -3629,7 +3779,7 @@
       }
     ],
     "fixes_available": true,
-    "last_checked": "2026-12-24T15:36:43.657517+00:00",
+    "last_checked": "2026-12-25T15:37:09.286536+00:00",
     "matched_target": true,
     "public_date": "2026-11-19T14:22:44Z",
     "score": 9.4,
